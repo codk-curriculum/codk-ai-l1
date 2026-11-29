@@ -1,0 +1,202 @@
+brand,model,price_usd,battery_mah,ram_gb,year
+Apple,iPhone 13,648,3240,4,2021
+Apple,iPhone 13 Pro,1580,3095,6,2021
+Apple,iPhone 13 Pro Max,898,4352,6,2021
+Apple,iPhone 13 mini,684,2438,4,2021
+Apple,iPhone 14,816,3279,6,2022
+Apple,iPhone 14 Plus,933,4323,6,2022
+Apple,iPhone 14 Pro,1088,3200,6,2022
+Apple,iPhone 14 Pro Max,"$1,213",4323,6,2022
+Apple,iPhone SE (2022),498,2018,4,2022
+Google,Pixel 5a 5G,358,4680,6,2021
+Google,Pixel 6,340,4614,8,2021
+Google,Pixel 6 Pro,336,5003,12,2021
+Google,Pixel 6a,285,4410,6,2022
+Google,Pixel 7,463,4355,8,2022
+Google,Pixel 7 Pro,670,5000,8,2022
+Google,Pixel 7a,394,4385,8,2023
+Google,Pixel Fold,1750,4821,12,2023
+Honor,90,393,5000,8,2023
+Honor,90 Lite,199,4500,8,2023
+Honor,90 Pro,440,5000,16,2023
+Honor,Magic V2,1130,5000,16,2023
+Honor,Play 40,180,5200,8,2023
+Honor,X50,180,5800,8,2023
+Honor,X50i,180,4500,8,2023
+Honor,X6a,150,5200,4,2023
+Huawei,nova 11i,279,5000,,2023
+Huawei,nova Y71,190,6000,,2023
+Huawei,nova Y91,280,7000,,2023
+OnePlus,10R,396,5000,8,2022
+OnePlus,10R 150W,340,4500,12,2022
+OnePlus,11R,480,5000,8,2023
+OnePlus,9R,308,4500,8,2021
+OnePlus,9RT 5G,789,4500,8,2021
+OnePlus,Ace,360,4500,8,2022
+OnePlus,Ace 2,390,5000,16,2023
+OnePlus,Ace 2 Pro,380,5000,24,2023
+OnePlus,Ace 2V,310,5000,16,2023
+OnePlus,Ace Pro,500,4800,16,2022
+OnePlus,Ace Racing,280,5000,8,2022
+OnePlus,Nord 2 5G,299,4500,6,2021
+OnePlus,Nord 2T,309,4500,8,2022
+OnePlus,Nord 3,429,5000,8,2023
+OnePlus,Nord CE 2 5G,319,4500,8,2022
+OnePlus,Nord CE 2 Lite 5G,229,5000,8,2022
+OnePlus,Nord CE 3 Lite,229,5000,8,2023
+OnePlus,Nord CE 5G,455,4500,6,2021
+OnePlus,Nord CE3,324,5000,8,2023
+OnePlus,Nord N20 5G,165,4500,6,2022
+OnePlus,Nord N20 SE,119,5000,4,2022
+OnePlus,Nord N200 5G,150,5000,4,2021
+OnePlus,Nord N30,300,5000,8,2023
+OnePlus,Nord N300,230,5000,4,2022
+Oppo,A58 4G,150,5000,6,2023
+Oppo,A78 4G,250,5000,8,2023
+Oppo,A98,270,5000,8,2023
+Oppo,F23,290,5000,8,2023
+Oppo,K11,759,5000,8,2023
+Oppo,K11x,899,5000,8,2023
+Oppo,Reno10,200,5000,8,2023
+Oppo,Reno10 (China),270,4600,8,2023
+Oppo,Reno10 Pro,479,4600,12,2023
+Oppo,Reno10 Pro (China),330,4600,16,2023
+Oppo,Reno10 Pro+,520,4700,16,2023
+Realme,11,240,5000,8,2023
+Realme,11 4G,280,5000,8,2023
+Realme,11 5G,296,5000,8,2023
+Realme,11 Pro,330,5000,8,2023
+Realme,11 Pro+,486,5000,8,2023
+Realme,11x,183,5000,8,2023
+Realme,C51,150,5000,4,2023
+Realme,C53,180,5000,6,2023
+Realme,C53 (India),110,5000,6,2023
+Realme,GT5,380,5240,16,2023
+Realme,GT5 240W,470,4600,24,2023
+Realme,Narzo 60,216,5000,8,2023
+Realme,Narzo 60 Pro,288,5000,8,2023
+Realme,Narzo N53,100,5000,6,2023
+Realme,Narzo N55,132,5000,8,2023
+samsung,Galaxy A02,147,5000,4,2021
+Samsung ,Galaxy A03,155,5000,4,2021
+SAMSUNG,Galaxy A03 Core,99,5000,2,2021
+Samsung,Galaxy A03s,149,5000,4,2021
+Samsung,Galaxy A04,102,5000,4,2022
+Samsung,Galaxy A04e,94,5000,4,2022
+Samsung,Galaxy A04s,118,5000,4,2022
+Samsung,Galaxy A12 (India),160,5000,6,2021
+Samsung,Galaxy A12 Nacho,249,5000,4,2021
+Samsung,Galaxy A13,161,5000,6,2022
+Samsung,Galaxy A13 (SM-A137),188,5000,4,2022
+Samsung,Galaxy A13 5G,163,5000,6,2021
+Samsung,Galaxy A14,130,5000,6,2023
+Samsung,Galaxy A14 5G,179,5000,8,2023
+Samsung,Galaxy A22,310,5000,6,2021
+Samsung,Galaxy A22 5G,229,5000,8,2021
+Samsung,Galaxy A23,210,5000,8,2022
+Samsung,Galaxy A23 5G,210,5000,8,2022
+Samsung,Galaxy A24 4G,176,5000,8,2023
+Samsung,Galaxy A32,274,5000,8,2021
+Samsung,Galaxy A32 5G,100,5000,8,2021
+Samsung,Galaxy A33 5G,244,5000,8,2022
+Samsung,Galaxy A34,281,5000,8,2023
+Samsung,Galaxy A52,349,4500,8,2021
+Samsung,Galaxy A52 5G,365,4500,8,2021
+Samsung,Galaxy A52s 5G,334,4500,8,2021
+Samsung,Galaxy A53 5G,309,5000,8,2022
+Samsung,Galaxy A54,359,5000,8,2023
+Samsung,Galaxy A72,450,5000,8,2021
+Samsung,Galaxy A73 5G,400,5000,8,2022
+Samsung,Galaxy F02s,100,5000,4,2021
+Samsung,Galaxy F04,97,5000,4,2023
+Samsung,Galaxy F12,130,6000,4,2021
+Samsung,Galaxy F13,120,6000,4,2022
+Samsung,Galaxy F14,150,6000,6,2023
+Samsung,Galaxy F22,170,6000,6,2021
+Samsung,Galaxy F23,228,5000,6,2022
+Samsung,Galaxy F34,210,6000,8,2023
+Samsung,Galaxy F42 5G,240,5000,8,2021
+Samsung,Galaxy F52 5G,260,4500,8,2021
+Samsung,Galaxy F54,380,6000,8,2023
+Samsung,Galaxy F62,130,7000,8,2021
+Samsung,Galaxy M02,169,5000,3,2021
+Samsung,Galaxy M02s,220,5000,4,2021
+Samsung,Galaxy M04,102,5000,4,2022
+Samsung,Galaxy M12,428,5000,4,2021
+Samsung,Galaxy M12 (India),667,6000,6,2021
+Samsung,Galaxy M13,145,5000,4,2022
+Samsung,Galaxy M13 (India),132,6000,6,2022
+Samsung,Galaxy M13 5G,207,5000,6,2022
+Samsung,Galaxy M14,180,6000,6,2023
+Samsung,Galaxy M21 2021,130,6000,6,2021
+Samsung,Galaxy M22,243,5000,6,2021
+Samsung,Galaxy M23,219,5000,6,2022
+Samsung,Galaxy M32,270,6000,8,2021
+Samsung,Galaxy M32 5G,220,5000,8,2021
+Samsung,Galaxy M33,223,6000,8,2022
+Samsung,Galaxy M34 5G,228,6000,8,2023
+Samsung,Galaxy M42 5G,220,5000,8,2021
+Samsung,Galaxy M52 5G,399,5000,8,2021
+Samsung,Galaxy M53,350,5000,8,2022
+Samsung,Galaxy M54,190,6000,8,2023
+Samsung,Galaxy M62,270,7000,8,2021
+Samsung,Galaxy Quantum 2,520,4500,6,2021
+Samsung,Galaxy S20 FE 2022,520,4500,6,2022
+Samsung,Galaxy S21 5G,240,4000,8,2021
+Samsung,Galaxy S21 FE 5G,475,4500,8,2022
+Samsung,Galaxy S21 Ultra 5G,539,5000,16,2021
+Samsung,Galaxy S21+ 5G,444,4800,8,2021
+Samsung,Galaxy S22 5G,565,3700,8,2022
+Samsung,Galaxy S22 Ultra 5G,825,5000,8,2022
+Samsung,Galaxy S22+ 5G,750,4500,8,2022
+Samsung,Galaxy S23,706,3900,8,2023
+Samsung,Galaxy S23,706,3900,8,2023
+Samsung,Galaxy S23 Ultra,1127,5000,8,2023
+Samsung,Galaxy S23+,1039,4700,8,2023
+Samsung,Galaxy Xcover 5,216,3000,4,2021
+Samsung,Galaxy Xcover6 Pro,426,4050,6,2022
+Samsung,Galaxy Z Flip3 5G,613,3300,8,2021
+Samsung,Galaxy Z Flip4,691,3700,8,2022
+Samsung,Galaxy Z Flip5,899,3700,8,2023
+Samsung,Galaxy Z Fold3 5G,835,4400,12,2021
+Samsung,Galaxy Z Fold4,1179,4400,12,2022
+Samsung,Galaxy Z Fold5,1498,4400,12,2023
+Vivo,vivo S17,400,50,8,2023
+Vivo,vivo S17 Pro,330,4600,8,2023
+Vivo,vivo S17e,330,4600,8,2023
+Vivo,vivo S17t,240,4600,12,2023
+Vivo,vivo T2 (India),120,4500,8,2023
+Vivo,vivo T2x (India),110,5000,8,2023
+Vivo,vivo V29 Lite,410,5000,8,2023
+Vivo,vivo X Flip,168,4400,12,2023
+Vivo,vivo X Fold2,228,4800,12,2023
+Vivo,vivo X90s,192,4810,8,2023
+Vivo,vivo Y02t,500,5000,4,2023
+Vivo,vivo Y27,140,5000,6,2023
+Vivo,vivo Y35+,280,5000,8,2023
+Vivo,vivo Y36,360,5000,8,2023
+Vivo,vivo Y36 (India),220,5000,8,2023
+Vivo,vivo Y36 5G,200,5000,8,2023
+Vivo,vivo Y77t,170,5000,8,2023
+Vivo,vivo Y78,430,5000,8,2023
+Vivo,vivo Y78 (China),1330,5000,8,2023
+Vivo,vivo Y78+,800,5000,8,2023
+Vivo,vivo iQOO 11S,420,4700,16,2023
+Vivo,vivo iQOO Neo 7 Pro,510,5000,8,2023
+Vivo,vivo iQOO Neo8,180,5000,16,2023
+Vivo,vivo iQOO Neo8 Pro,220,5000,16,2023
+Vivo,vivo iQOO Z7 Pro,288,4600,8,2023
+Vivo,vivo iQOO Z7s,210,4500,8,2023
+Xiaomi,13 Ultra,899,5000,16,2023
+Xiaomi,Civi 3,330,4500,16,2023
+Xiaomi,Mix Fold 3,1150,4800,16,2023
+Xiaomi,Poco C51,83,5000,4,2023
+Xiaomi,Poco F5,401,5000,8,2023
+Xiaomi,Poco F5 Pro,530,5160,8,2023
+Xiaomi,Poco M6 Pro,135,5000,6,2023
+Xiaomi,Redmi 12,134,5000,8,2023
+Xiaomi,Redmi 12 5G,120,5000,8,2023
+Xiaomi,Redmi K60 Ultra,330,5000,24,2023
+Xiaomi,Redmi Note 12R,150,5000,8,2023
+Xiaomi,Redmi Note 12R Pro,220,5000,12,2023
+Xiaomi,Redmi Note 12T Pro,340,5080,8,2023

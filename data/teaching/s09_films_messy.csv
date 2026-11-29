@@ -1,0 +1,202 @@
+title,genre,year,minutes,rating
+A Cinderella Story,Comedy,2004,95,5.8
+A League of Their Own,Comedy,1992,128,7.1
+Airplane!,Comedy,1980,88,7.8
+Aladdin,Animation,1992,90,8.0
+Alice in Wonderland,Adventure,2010,108,6.5
+American Graffiti,Comedy,1973,110,7.5
+Anastasia,Animation,1997,94,7.0
+Annie Hall,Comedy,1977,93,8.2
+Apollo 13,Adventure,1995,140,7.6
+Around the World in 80 Days,Action,2004,120,5.8
+Atlantis: The Lost Empire,Animation,2001,95,6.7
+Back to the Future,Adventure,1985,116,8.5
+Back to the Future Part II,Adventure,1989,108,7.8
+Back to the Future Part III,Adventure,1990,118,7.4
+Barry Lyndon,Drama,1975,184,8.1
+Beauty and the Beast,Animation,1991,84,8.1
+Becoming Jane,Biography,2007,120,7.1
+Bedtime Stories,Comedy,2008,99,6.1
+Bolt,Animation,2008,96,7.0
+Brave,Animation,2012,93,7.2
+Bride Wars,Comedy,2009,89,5.3
+Bridge to Terabithia,Adventure,2007,96,7.2
+Cars,Animation,2006,117,7.3
+Cars 2,Animation,2011,106,6.4
+Casper,Comedy,1995,100,5.9
+Charlie and the Chocolate Factory,Adventure,2005,115,6.8
+Chicken Run,Animation,2000,84,7.1
+City of Ember,Adventure,2008,90,6.5
+Close Encounters of the Third Kind,Adventure,1977,137,7.7
+Cloudy with a Chance of Meatballs,Animation,2009,90,7.0
+Conan the Destroyer,Action,1984,,5.8
+Contact,Drama,1997,150,7.4
+Cool Runnings,Adventure,1993,98,6.8
+Corpse Bride,Animation,2005,77,7.4
+Daddy Day Care,Comedy,2003,92,5.5
+Dead Poets Society,Drama,1989,128,8.0
+Despicable Me 2,Animation,2013,98,7.6
+Ella Enchanted,Comedy,2004,96,6.3
+Enchanted,Comedy,2007,107,7.2
+Epic,Animation,2013,102,6.7
+Eragon,Action,2006,104,5.1
+Fantastic Mr. Fox,Animation,2009,87,7.8
+Finding Nemo,Animation,2003,100,8.2
+Finding Neverland,Biography,2004,106,7.8
+Flash Gordon,Action,1980,111,6.4
+Flubber,Comedy,1997,93,4.9
+Flushed Away,Animation,2006,85,6.7
+Frankenweenie,Animation,2012,87,7.0
+Freaky Friday,Comedy,2003,97,6.1
+Frozen,Animation,2013,102,7.9
+Galaxy Quest,Adventure,1999,102,7.3
+George of the Jungle,Action,1997,92,5.4
+Ghostbusters,Comedy,1984,,7.8
+"Good Night, and Good Luck.",Drama,2005,93,7.6
+Groundhog Day,Comedy,1993,101,8.1
+Hairspray,Comedy,2007,117,6.9
+Harry Potter and the Chamber of Secrets,Adventure,2002,161,7.3
+Harry Potter and the Half-Blood Prince,Adventure,2009,153,7.4
+Hercules,Animation,1997,93,7.2
+High School Musical 3: Senior Year,Comedy,2008,112,4.2
+Hocus Pocus,Comedy,1993,96,6.5
+Holes,Adventure,2003,117,7.1
+Home Alone,Comedy,1990,103,7.4
+Hoodwinked!,Animation,2005,80,6.6
+Hook,Adventure,1991,144,6.6
+Hotel Transylvania,Animation,2012,91,7.1
+How to Train Your Dragon,Animation,2010,98,8.2
+Hugo,Adventure,2011,126,7.6
+Ice Age,Animation,2002,81,7.6
+Ice Age: Dawn of the Dinosaurs,Animation,2009,94,7.1
+Ice Age: The Meltdown,Animation,2006,91,6.9
+Indiana Jones and the Temple of Doom,Action,1984,118,7.6
+Inkheart,Adventure,2008,106,6.1
+Jingle All the Way,Comedy,1996,89,5.3
+Journey to the Center of the Earth,Action,2008,93,5.8
+Jumanji,Adventure,1995,104,6.7
+Kung Fu Panda,Animation,2008,90,7.6
+Kung Fu Panda 2,Animation,2011,91,7.4
+Legend,Fantasy,1985,89,6.4
+Letters to Juliet,Comedy,2010,105,6.5
+Life of Pi,Adventure,2012,127,8.1
+Little Women,Drama,1994,115,7.3
+Madagascar,Animation,2005,86,6.9
+Megamind,Animation,2010,95,7.3
+Miracle,Drama,2004,135,7.5
+Mirror Mirror,Adventure,2012,106,5.6
+Mission to Mars,Adventure,2000,114,5.5
+Monster House,Animation,2006,91,6.7
+Monsters vs Aliens,Animation,2009,94,6.6
+"Monsters, Inc.",Animation,2001,92,8.1
+Monty Python and the Holy Grail,Adventure,1975,91,8.4
+Mulan,Animation,1998,88,7.5
+My Big Fat Greek Wedding,Comedy,2002,95,6.6
+Nacho Libre,Comedy,2006,92,5.7
+Napoleon Dynamite,Comedy,2004,82,6.9
+Night at the Museum,Action,2006,108,6.3
+No Reservations,Comedy,2007,104,6.3
+Open Season,Animation,2006,83,6.2
+Oz the Great and Powerful,Adventure,2013,130,6.4
+ParaNorman,Animation,2012,92,7.0
+Percy Jackson: Sea of Monsters,Adventure,2013,106,6.0
+Peter Pan,Adventure,2003,113,6.9
+Planet 51,Animation,2009,91,6.1
+Pocahontas,Animation,1995,81,6.5
+Puss in Boots,Animation,2011,90,6.7
+Raiders of the Lost Ark,Action,1981,115,8.6
+Rango,Animation,2011,107,7.3
+Ratatouille,Animation,2007,111,8.0
+Remember the Titans,Biography,2000,113,7.7
+Rio,Animation,2011,96,7.0
+Rise of the Guardians,Animation,2012,97,7.3
+Robots,Animation,2005,91,6.3
+Rocky,Drama,1976,119,8.1
+Scooby-Doo,Adventure,2002,86,4.9
+Secondhand Lions,Comedy,2003,109,7.6
+Sense and Sensibility,Drama,1995,136,7.7
+Shaolin Soccer,Action,2001,87,7.3
+Shark Tale,Animation,2004,90,6.0
+Shrek,Animation,2001,90,7.9
+Shrek,Animation,2001,90,7.9
+Shrek 2,Animation,2004,93,7.3
+Shrek Forever After,Animation,2010,93,6.4
+Shrek the Third,Animation,2007,93,6.0
+Sky Captain and the World of Tomorrow,Action,2004,106,6.1
+Sky High,Adventure,2005,100,6.2
+Son of the Mask,Adventure,2005,94,2.1
+Space Jam,Animation,1996,88,6.1
+Spaceballs,Adventure,1987,96,7.1
+Speed Racer,Action,2008,135,6.1
+Splash,Comedy,1984,111,6.2
+Spy Kids,Action,2001,88,5.4
+Spy Kids 2: Island of Lost Dreams,Action,2002,100,5.0
+Spy Kids 3-D: Game Over,Action,2003,84,4.1
+Star Trek III: The Search for Spock,Action,1984,105,6.6
+Star Trek V: The Final Frontier,Action,1989,107,5.3
+Star Trek VI: The Undiscovered Country,Action,1991,113,7.2
+Star Trek: Insurrection,Action,1998,103,6.4
+Star Trek: The Motion Picture,Adventure,1979,132,6.3
+Star Wars: Episode I - The Phantom Menace,Action,1999,136,6.5
+Star Wars: Episode II - Attack of the Clones,Action,2002,142,6.8
+Star Wars: Episode V - The Empire Strikes Back,Action,1980,124,8.8
+Star Wars: Episode VI - Return of the Jedi,Action,1983,134,8.4
+Stuart Little,Animation,1999,84,5.9
+Super Mario Bros.,Adventure,1993,104,4.0
+Superman,Action,1978,143,7.4
+Superman II,Action,1980,127,6.8
+Superman III,Action,1983,125,4.9
+TMNT,Animation,2007,87,6.4
+TRON,Action,1982,96,6.8
+Tangled,Animation,2010,100,7.9
+Tarzan,Animation,1999,88,7.2
+Teenage Mutant Ninja Turtles II: The Secret of the Ooze,Action,1991,88,5.9
+That Thing You Do!,Comedy,1996,108,6.8
+The Adventures of Tintin,Animation,2011,107,7.4
+The Age of Innocence,Drama,1993,139,7.3
+The Chronicles of Narnia: Prince Caspian,Action,2008,150,6.6
+"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",Adventure,2005,143,6.9
+The Chronicles of Narnia: The Voyage of the Dawn Treader,Adventure,2010,113,6.4
+The Croods,Animation,2013,98,7.3
+The Hudsucker Proxy,Comedy,1994,111,7.4
+The Hunchback of Notre Dame,Animation,1996,91,6.8
+The Incredibles,Animation,2004,115,8.0
+The Iron Giant,Animation,1999,86,7.9
+The Karate Kid,Action,1984,126,7.2
+The Lake House,Drama,2006,99,6.8
+The Land Before Time,Animation,1988,69,7.3
+The Last Airbender,Action,2010,103,4.4
+The Legend of Zorro,Action,2005,129,5.9
+The Lion King,Animation,1994,89 min,8.5
+The Majestic,Drama,2001,152,6.9
+The Mighty Ducks,Action,1992,100,6.3
+The Muppets,Comedy,2011,103,7.2
+The Pirates! Band of Misfits,Animation,2012,88,6.7
+The Prince of Egypt,Animation,1998,99,6.9
+The Princess Bride,Adventure,1987,98,8.2
+The Princess Diaries,Comedy,2001,115,6.1
+The Princess Diaries 2: Royal Engagement,Comedy,2004,113,5.6
+The Princess and the Frog,Animation,2009,97,7.2
+The Remains of the Day,Drama,1993,134,8.0
+The Road to El Dorado,Animation,2000,89,6.8
+The Santa Clause,Comedy,1994,97,6.3
+The Smurfs,Animation,2011,103,5.5
+The Truman Show,Comedy,1998,103,8.0
+The Young Victoria,Biography,2009,105,7.3
+Time Bandits,Adventure,1981,110,7.0
+Titan A.E.,Animation,2000,94,6.6
+Top Gun,Action,1986,110,6.8
+Toy Story,Animation,1995,81,8.3
+Toy Story 2,Animation,1999,92,7.9
+Toy Story 3,Animation,2010,103,8.5
+Treasure Planet,Animation,2002,95,7.0
+Turbo,Animation,2013,96,6.5
+Twins,Comedy,1988,107,5.9
+Up,Animation,2009,96,8.3
+We Are Marshall,Drama,2006,131,7.1
+We Bought a Zoo,Drama,2011,124,7.2
+Where the Wild Things Are,Adventure,2009,101,6.8
+Wreck-It Ralph,Animation,2012,108,7.8
+You Again,Comedy,2010,105,5.8
+Young Frankenstein,Comedy,1974,106,8.1
+Zathura: A Space Adventure,Action,2005,113,6.1

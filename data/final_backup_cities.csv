@@ -1,0 +1,205 @@
+city,country,month,avg_temp_c,sun_per_day,sunshine_hours,latitude
+Cairo,Egypt,Jan,13.6,7.4,229.4,30.0
+Cairo,Egypt,Feb,14.9,8.4,234.9,30.0
+Cairo,Egypt,Mar,16.9,9.0,279.0,30.0
+Cairo,Egypt,Apr,21.2,10.2,306.0,30.0
+Cairo,Egypt,May,24.5,10.7,331.7,30.0
+Cairo,Egypt,Jun,27.3,12.1,363.0,30.0
+Cairo,Egypt,Jul,27.6,12.0,372.0,30.0
+Cairo,Egypt,Aug,27.4,11.5,356.5,30.0
+Cairo,Egypt,Sep,26.0,10.6,318.0,30.0
+Cairo,Egypt,Oct,23.3,9.5,294.5,30.0
+Cairo,Egypt,Nov,18.9,8.2,246.0,30.0
+Cairo,Egypt,Dec,15.0,6.8,210.8,30.0
+Alexandria,Egypt,Jan,13.4,7.0,217.0,31.2
+Alexandria,Egypt,Feb,13.9,8.1,226.2,31.2
+Alexandria,Egypt,Mar,15.7,9.0,279.0,31.2
+Alexandria,Egypt,Apr,18.5,10.6,318.0,31.2
+Alexandria,Egypt,May,21.2,10.9,337.9,31.2
+Alexandria,Egypt,Jun,24.3,11.9,357.0,31.2
+Alexandria,Egypt,Jul,25.9,12.0,372.0,31.2
+Alexandria,Egypt,Aug,26.3,11.9,368.9,31.2
+Alexandria,Egypt,Sep,25.1,11.1,333.0,31.2
+Alexandria,Egypt,Oct,22.0,9.9,306.9,31.2
+Alexandria,Egypt,Nov,18.7,8.2,246.0,31.2
+Alexandria,Egypt,Dec,14.9,6.7,207.7,31.2
+Rabat,Morocco,Jan,12.6,5.8,179.8,34.0
+Rabat,Morocco,Feb,13.1,6.6,183.6,34.0
+Rabat,Morocco,Mar,14.2,7.5,232.5,34.0
+Rabat,Morocco,Apr,15.2,8.5,255.0,34.0
+Rabat,Morocco,May,17.4,9.4,291.4,34.0
+Rabat,Morocco,Jun,19.8,9.6,288.0,34.0
+Rabat,Morocco,Jul,22.2,10.2,316.2,34.0
+Rabat,Morocco,Aug,22.4,9.9,306.9,34.0
+Rabat,Morocco,Sep,21.5,8.7,261.0,34.0
+Rabat,Morocco,Oct,19.0,7.6,235.6,34.0
+Rabat,Morocco,Nov,15.9,6.3,189.0,34.0
+Rabat,Morocco,Dec,13.2,5.8,179.8,34.0
+Marrakesh,Morocco,Jan,12.2,7.1,220.1,31.6
+Marrakesh,Morocco,Feb,13.8,7.6,211.8,31.6
+Marrakesh,Morocco,Mar,15.8,8.0,248.0,31.6
+Marrakesh,Morocco,Apr,17.3,8.5,255.0,31.6
+Marrakesh,Morocco,May,20.6,9.3,288.3,31.6
+Marrakesh,Morocco,Jun,23.8,10.5,315.0,31.6
+Marrakesh,Morocco,Jul,28.3,10.8,334.8,31.6
+Marrakesh,Morocco,Aug,28.3,10.2,316.2,31.6
+Marrakesh,Morocco,Sep,25.3,8.8,264.0,31.6
+Marrakesh,Morocco,Oct,21.1,7.9,244.9,31.6
+Marrakesh,Morocco,Nov,16.3,7.1,213.0,31.6
+Marrakesh,Morocco,Dec,12.6,7.1,220.1,31.6
+Ouarzazate,Morocco,Jan,9.3,8.1,251.8,30.9
+Ouarzazate,Morocco,Feb,11.9,8.7,244.9,30.9
+Ouarzazate,Morocco,Mar,14.8,9.6,297.2,30.9
+Ouarzazate,Morocco,Apr,17.6,10.5,315.2,30.9
+Ouarzazate,Morocco,May,21.7,10.7,332.7,30.9
+Ouarzazate,Morocco,Jun,25.9,11.2,335.0,30.9
+Ouarzazate,Morocco,Jul,29.5,10.2,317.7,30.9
+Ouarzazate,Morocco,Aug,28.8,9.5,293.2,30.9
+Ouarzazate,Morocco,Sep,24.6,8.9,266.4,30.9
+Ouarzazate,Morocco,Oct,19.4,8.8,271.3,30.9
+Ouarzazate,Morocco,Nov,13.7,8.1,242.9,30.9
+Ouarzazate,Morocco,Dec,9.5,8.0,248.1,30.9
+Tripoli,Libya,Jan,12.7,6.6,206.0,32.9
+Tripoli,Libya,Feb,13.9,7.6,214.0,32.9
+Tripoli,Libya,Mar,15.3,7.6,237.0,32.9
+Tripoli,Libya,Apr,18.7,8.3,250.0,32.9
+Tripoli,Libya,May,21.9,10.2,315.0,32.9
+Tripoli,Libya,Jun,25.3,10.4,312.0,32.9
+Tripoli,Libya,Jul,26.7,12.1,376.0,32.9
+Tripoli,Libya,Aug,27.7,11.4,352.0,32.9
+Tripoli,Libya,Sep,26.2,9.0,271.0,32.9
+Tripoli,Libya,Oct,21.5,7.9,244.0,32.9
+Tripoli,Libya,Nov,16.8,7.1,212.0,32.9
+Tripoli,Libya,Dec,13.9,6.4,198.0,32.9
+Benghazi,Libya,Jan,12.5,5.8,179.8,32.1
+Benghazi,Libya,Feb,13.2,6.9,192.0,32.1
+Benghazi,Libya,Mar,14.9,7.5,232.5,32.1
+Benghazi,Libya,Apr,18.7,8.4,252.0,32.1
+Benghazi,Libya,May,22.5,10.3,319.3,32.1
+Benghazi,Libya,Jun,25.5,10.9,327.0,32.1
+Benghazi,Libya,Jul,25.9,12.3,381.3,32.1
+Benghazi,Libya,Aug,26.5,11.8,365.8,32.1
+Benghazi,Libya,Sep,25.1,9.6,288.0,32.1
+Benghazi,Libya,Oct,22.1,8.1,251.1,32.1
+Benghazi,Libya,Nov,18.2,7.1,213.0,32.1
+Benghazi,Libya,Dec,14.1,5.4,167.4,32.1
+Port Sudan,Sudan,Jan,23.3,6.9,214.0,19.6
+Port Sudan,Sudan,Feb,23.0,8.2,230.0,19.6
+Port Sudan,Sudan,Mar,24.3,9.1,282.0,19.6
+Port Sudan,Sudan,Apr,26.5,10.4,312.0,19.6
+Port Sudan,Sudan,May,29.3,10.9,338.0,19.6
+Port Sudan,Sudan,Jun,32.2,10.3,309.0,19.6
+Port Sudan,Sudan,Jul,34.1,9.9,307.0,19.6
+Port Sudan,Sudan,Aug,34.5,9.6,298.0,19.6
+Port Sudan,Sudan,Sep,32.1,10.0,300.0,19.6
+Port Sudan,Sudan,Oct,29.3,9.9,307.0,19.6
+Port Sudan,Sudan,Nov,27.3,8.3,249.0,19.6
+Port Sudan,Sudan,Dec,24.7,7.6,236.0,19.6
+Khartoum,Sudan,Jan,23.2,11.0,341.0,15.6
+Khartoum,Sudan,Feb,25.0,11.1,311.0,15.6
+Khartoum,Sudan,Mar,28.7,10.0,310.0,15.6
+Khartoum,Sudan,Apr,31.9,11.0,330.0,15.6
+Khartoum,Sudan,May,34.5,9.7,300.0,15.6
+Khartoum,Sudan,Jun,34.3,10.0,300.0,15.6
+Khartoum,Sudan,Jul,32.1,9.0,279.0,15.6
+Khartoum,Sudan,Aug,31.5,9.0,279.0,15.6
+Khartoum,Sudan,Sep,32.5,10.0,300.0,15.6
+Khartoum,Sudan,Oct,32.4,10.0,310.0,15.6
+Khartoum,Sudan,Nov,28.1,11.0,330.0,15.6
+Khartoum,Sudan,Dec,24.5,11.0,341.0,15.6
+Tunis,Tunisia,Jan,11.5,4.7,145.7,36.8
+Tunis,Tunisia,Feb,12.0,5.9,165.3,36.8
+Tunis,Tunisia,Mar,13.2,6.4,198.4,36.8
+Tunis,Tunisia,Apr,15.6,7.5,225.0,36.8
+Tunis,Tunisia,May,19.3,9.1,282.1,36.8
+Tunis,Tunisia,Jun,23.2,10.3,309.0,36.8
+Tunis,Tunisia,Jul,26.3,11.5,356.5,36.8
+Tunis,Tunisia,Aug,26.8,10.6,328.6,36.8
+Tunis,Tunisia,Sep,24.4,8.6,258.0,36.8
+Tunis,Tunisia,Oct,20.4,7.0,217.0,36.8
+Tunis,Tunisia,Nov,15.9,5.8,174.0,36.8
+Tunis,Tunisia,Dec,12.5,4.8,148.8,36.8
+Gabès,Tunisia,Jan,12.0,7.1,220.1,33.9
+Gabès,Tunisia,Feb,13.3,7.7,215.6,33.9
+Gabès,Tunisia,Mar,15.1,8.1,251.1,33.9
+Gabès,Tunisia,Apr,17.7,8.9,267.0,33.9
+Gabès,Tunisia,May,20.8,10.1,313.1,33.9
+Gabès,Tunisia,Jun,24.0,10.7,321.0,33.9
+Gabès,Tunisia,Jul,26.6,12.0,372.0,33.9
+Gabès,Tunisia,Aug,27.4,11.4,353.4,33.9
+Gabès,Tunisia,Sep,25.6,9.3,279.0,33.9
+Gabès,Tunisia,Oct,21.7,8.4,260.4,33.9
+Gabès,Tunisia,Nov,16.8,7.6,228.0,33.9
+Gabès,Tunisia,Dec,13.0,6.8,210.8,33.9
+Baghdad,Iraq,Jan,9.7,6.2,192.2,33.3
+Baghdad,Iraq,Feb,12.0,7.3,203.3,33.3
+Baghdad,Iraq,Mar,16.6,7.9,244.9,33.3
+Baghdad,Iraq,Apr,22.6,8.5,255.0,33.3
+Baghdad,Iraq,May,28.3,9.7,300.7,33.3
+Baghdad,Iraq,Jun,32.3,11.6,348.0,33.3
+Baghdad,Iraq,Jul,34.8,11.2,347.2,33.3
+Baghdad,Iraq,Aug,34.0,11.4,353.4,33.3
+Baghdad,Iraq,Sep,30.5,10.5,315.0,33.3
+Baghdad,Iraq,Oct,24.7,8.8,272.8,33.3
+Baghdad,Iraq,Nov,16.5,7.1,213.0,33.3
+Baghdad,Iraq,Dec,11.2,6.3,195.3,33.3
+Beirut,Lebanon,Jan,14.0,4.2,131.0,33.9
+Beirut,Lebanon,Feb,14.0,5.1,143.0,33.9
+Beirut,Lebanon,Mar,16.0,6.2,191.0,33.9
+Beirut,Lebanon,Apr,18.7,8.1,243.0,33.9
+Beirut,Lebanon,May,21.7,10.0,310.0,33.9
+Beirut,Lebanon,Jun,24.9,11.6,348.0,33.9
+Beirut,Lebanon,Jul,27.1,11.6,360.0,33.9
+Beirut,Lebanon,Aug,27.8,10.8,334.0,33.9
+Beirut,Lebanon,Sep,26.8,9.6,288.0,33.9
+Beirut,Lebanon,Oct,24.1,7.9,245.0,33.9
+Beirut,Lebanon,Nov,19.5,6.7,200.0,33.9
+Beirut,Lebanon,Dec,15.8,4.7,147.0,33.9
+Muscat,Oman,Jan,21.0,8.7,268.6,23.6
+Muscat,Oman,Feb,22.0,8.7,244.8,23.6
+Muscat,Oman,Mar,25.0,9.0,278.3,23.6
+Muscat,Oman,Apr,30.0,9.8,292.5,23.6
+Muscat,Oman,May,34.0,11.2,347.4,23.6
+Muscat,Oman,Jun,35.0,10.9,325.7,23.6
+Muscat,Oman,Jul,34.0,9.0,277.7,23.6
+Muscat,Oman,Aug,32.0,9.0,278.6,23.6
+Muscat,Oman,Sep,31.0,10.1,303.9,23.6
+Muscat,Oman,Oct,30.0,10.2,316.9,23.6
+Muscat,Oman,Nov,25.0,9.7,291.9,23.6
+Muscat,Oman,Dec,22.0,8.6,267.0,23.6
+Abha,Saudi Arabia,Jan,13.8,8.6,266.6,18.2
+Abha,Saudi Arabia,Feb,15.4,9.5,265.6,18.2
+Abha,Saudi Arabia,Mar,17.2,9.5,294.5,18.2
+Abha,Saudi Arabia,Apr,19.3,9.4,282.0,18.2
+Abha,Saudi Arabia,May,21.8,9.3,288.3,18.2
+Abha,Saudi Arabia,Jun,24.0,9.2,276.0,18.2
+Abha,Saudi Arabia,Jul,23.7,7.5,232.5,18.2
+Abha,Saudi Arabia,Aug,23.0,7.7,238.7,18.2
+Abha,Saudi Arabia,Sep,22.5,9.1,273.0,18.2
+Abha,Saudi Arabia,Oct,19.1,9.4,291.4,18.2
+Abha,Saudi Arabia,Nov,16.0,9.1,273.0,18.2
+Abha,Saudi Arabia,Dec,14.3,8.6,266.6,18.2
+Riyadh,Saudi Arabia,Jan,14.0,6.9,212.4,24.7
+Riyadh,Saudi Arabia,Feb,16.7,8.1,226.6,24.7
+Riyadh,Saudi Arabia,Mar,21.0,7.1,219.8,24.7
+Riyadh,Saudi Arabia,Apr,26.4,8.1,242.3,24.7
+Riyadh,Saudi Arabia,May,32.2,9.3,287.7,24.7
+Riyadh,Saudi Arabia,Jun,35.2,10.9,328.2,24.7
+Riyadh,Saudi Arabia,Jul,36.3,10.7,332.1,24.7
+Riyadh,Saudi Arabia,Aug,36.0,10.0,309.2,24.7
+Riyadh,Saudi Arabia,Sep,32.8,9.1,271.6,24.7
+Riyadh,Saudi Arabia,Oct,27.5,10.0,311.4,24.7
+Riyadh,Saudi Arabia,Nov,20.4,9.0,269.2,24.7
+Riyadh,Saudi Arabia,Dec,15.4,6.9,214.3,24.7
+Dubai,United Arab Emirates,Jan,18.7,8.2,254.2,25.3
+Dubai,United Arab Emirates,Feb,19.3,8.2,229.6,25.3
+Dubai,United Arab Emirates,Mar,22.3,8.2,254.2,25.3
+Dubai,United Arab Emirates,Apr,26.1,9.8,294.0,25.3
+Dubai,United Arab Emirates,May,29.9,11.1,344.1,25.3
+Dubai,United Arab Emirates,Jun,32.2,11.4,342.0,25.3
+Dubai,United Arab Emirates,Jul,34.4,10.4,322.4,25.3
+Dubai,United Arab Emirates,Aug,34.4,10.2,316.2,25.3
+Dubai,United Arab Emirates,Sep,32.1,10.3,309.0,25.3
+Dubai,United Arab Emirates,Oct,28.7,9.8,303.8,25.3
+Dubai,United Arab Emirates,Nov,24.3,9.5,285.0,25.3
+Dubai,United Arab Emirates,Dec,20.6,8.2,254.2,25.3

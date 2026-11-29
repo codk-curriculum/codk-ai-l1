@@ -1,0 +1,169 @@
+city,country,month,avg_temp_c
+Manama,Bahrain,Jan,17.2
+Manama,Bahrain,Feb,18.0
+Manama,Bahrain,Mar,21.2
+Manama,Bahrain,Apr,25.3
+Manama,Bahrain,May,30.0
+Manama,Bahrain,Jun,32.6
+Manama,Bahrain,Jul,34.1
+Manama,Bahrain,Aug,34.2
+Manama,Bahrain,Sep,32.5
+Manama,Bahrain,Oct,29.3
+Manama,Bahrain,Nov,24.5
+Manama,Bahrain,Dec,19.3
+Tehran,Iran,Jan,4.7
+Tehran,Iran,Feb,7.0
+Tehran,Iran,Mar,11.8
+Tehran,Iran,Apr,17.6
+Tehran,Iran,May,23.2
+Tehran,Iran,Jun,28.8
+Tehran,Iran,Jul,31.4
+Tehran,Iran,Aug,30.5
+Tehran,Iran,Sep,26.3
+Tehran,Iran,Oct,19.6
+Tehran,Iran,Nov,11.6
+Tehran,Iran,Dec,6.5
+Ahvaz,Iran,Jan,12.3
+Ahvaz,Iran,Feb,14.7
+Ahvaz,Iran,Mar,19.0
+Ahvaz,Iran,Apr,24.9
+Ahvaz,Iran,May,31.1
+Ahvaz,Iran,Jun,35.2
+Ahvaz,Iran,Jul,37.3
+Ahvaz,Iran,Aug,36.7
+Ahvaz,Iran,Sep,33.0
+Ahvaz,Iran,Oct,27.3
+Ahvaz,Iran,Nov,19.8
+Ahvaz,Iran,Dec,14.0
+Tabriz,Iran,Jan,-1.7
+Tabriz,Iran,Feb,0.5
+Tabriz,Iran,Mar,5.6
+Tabriz,Iran,Apr,11.5
+Tabriz,Iran,May,16.7
+Tabriz,Iran,Jun,22.1
+Tabriz,Iran,Jul,26.0
+Tabriz,Iran,Aug,25.9
+Tabriz,Iran,Sep,21.4
+Tabriz,Iran,Oct,14.5
+Tabriz,Iran,Nov,7.1
+Tabriz,Iran,Dec,1.2
+Erbil,Iraq,Jan,6.2
+Erbil,Iraq,Feb,8.1
+Erbil,Iraq,Mar,12.2
+Erbil,Iraq,Apr,17.4
+Erbil,Iraq,May,23.6
+Erbil,Iraq,Jun,28.9
+Erbil,Iraq,Jul,32.9
+Erbil,Iraq,Aug,32.1
+Erbil,Iraq,Sep,28.2
+Erbil,Iraq,Oct,21.4
+Erbil,Iraq,Nov,14.1
+Erbil,Iraq,Dec,8.3
+Kuwait City,Kuwait,Jan,12.5
+Kuwait City,Kuwait,Feb,14.8
+Kuwait City,Kuwait,Mar,19.3
+Kuwait City,Kuwait,Apr,24.9
+Kuwait City,Kuwait,May,31.5
+Kuwait City,Kuwait,Jun,36.0
+Kuwait City,Kuwait,Jul,37.7
+Kuwait City,Kuwait,Aug,36.8
+Kuwait City,Kuwait,Sep,33.3
+Kuwait City,Kuwait,Oct,27.3
+Kuwait City,Kuwait,Nov,19.9
+Kuwait City,Kuwait,Dec,14.1
+Mecca,Saudi Arabia,Jan,24.3
+Mecca,Saudi Arabia,Feb,25.4
+Mecca,Saudi Arabia,Mar,27.8
+Mecca,Saudi Arabia,Apr,31.3
+Mecca,Saudi Arabia,May,34.6
+Mecca,Saudi Arabia,Jun,36.2
+Mecca,Saudi Arabia,Jul,36.2
+Mecca,Saudi Arabia,Aug,35.9
+Mecca,Saudi Arabia,Sep,35.2
+Mecca,Saudi Arabia,Oct,32.5
+Mecca,Saudi Arabia,Nov,28.7
+Mecca,Saudi Arabia,Dec,25.9
+Damascus,Syria,Jan,6.1
+Damascus,Syria,Feb,7.7
+Damascus,Syria,Mar,11.4
+Damascus,Syria,Apr,16.2
+Damascus,Syria,May,20.8
+Damascus,Syria,Jun,25.0
+Damascus,Syria,Jul,27.3
+Damascus,Syria,Aug,27.0
+Damascus,Syria,Sep,24.0
+Damascus,Syria,Oct,19.0
+Damascus,Syria,Nov,12.1
+Damascus,Syria,Dec,7.5
+Ankara,Turkey,Jan,0.4
+Ankara,Turkey,Feb,1.9
+Ankara,Turkey,Mar,6.0
+Ankara,Turkey,Apr,11.3
+Ankara,Turkey,May,16.1
+Ankara,Turkey,Jun,20.1
+Ankara,Turkey,Jul,23.6
+Ankara,Turkey,Aug,23.4
+Ankara,Turkey,Sep,18.8
+Ankara,Turkey,Oct,13.0
+Ankara,Turkey,Nov,7.0
+Ankara,Turkey,Dec,2.6
+Erzurum,Turkey,Jan,-10.2
+Erzurum,Turkey,Feb,-8.7
+Erzurum,Turkey,Mar,-2.7
+Erzurum,Turkey,Apr,5.1
+Erzurum,Turkey,May,10.2
+Erzurum,Turkey,Jun,14.1
+Erzurum,Turkey,Jul,18.4
+Erzurum,Turkey,Aug,18.7
+Erzurum,Turkey,Sep,13.9
+Erzurum,Turkey,Oct,7.5
+Erzurum,Turkey,Nov,0.4
+Erzurum,Turkey,Dec,-6.7
+İzmir,Turkey,Jan,8.9
+İzmir,Turkey,Feb,9.5
+İzmir,Turkey,Mar,11.7
+İzmir,Turkey,Apr,15.9
+İzmir,Turkey,May,20.8
+İzmir,Turkey,Jun,25.6
+İzmir,Turkey,Jul,28.0
+İzmir,Turkey,Aug,27.7
+İzmir,Turkey,Sep,23.7
+İzmir,Turkey,Oct,18.8
+İzmir,Turkey,Nov,14.0
+İzmir,Turkey,Dec,10.6
+Abu Dhabi,United Arab Emirates,Jan,19.1
+Abu Dhabi,United Arab Emirates,Feb,20.6
+Abu Dhabi,United Arab Emirates,Mar,23.4
+Abu Dhabi,United Arab Emirates,Apr,27.7
+Abu Dhabi,United Arab Emirates,May,31.8
+Abu Dhabi,United Arab Emirates,Jun,33.7
+Abu Dhabi,United Arab Emirates,Jul,35.5
+Abu Dhabi,United Arab Emirates,Aug,35.9
+Abu Dhabi,United Arab Emirates,Sep,33.3
+Abu Dhabi,United Arab Emirates,Oct,29.7
+Abu Dhabi,United Arab Emirates,Nov,25.2
+Abu Dhabi,United Arab Emirates,Dec,21.1
+Aden,Yemen,Jan,25.7
+Aden,Yemen,Feb,26.0
+Aden,Yemen,Mar,27.2
+Aden,Yemen,Apr,28.9
+Aden,Yemen,May,31.0
+Aden,Yemen,Jun,32.7
+Aden,Yemen,Jul,32.7
+Aden,Yemen,Aug,31.5
+Aden,Yemen,Sep,31.6
+Aden,Yemen,Oct,28.9
+Aden,Yemen,Nov,27.1
+Aden,Yemen,Dec,26.0
+Sanaa,Yemen,Jan,12.6
+Sanaa,Yemen,Feb,14.1
+Sanaa,Yemen,Mar,16.3
+Sanaa,Yemen,Apr,16.6
+Sanaa,Yemen,May,18.0
+Sanaa,Yemen,Jun,19.3
+Sanaa,Yemen,Jul,20.0
+Sanaa,Yemen,Aug,19.6
+Sanaa,Yemen,Sep,17.8
+Sanaa,Yemen,Oct,15.0
+Sanaa,Yemen,Nov,12.9
+Sanaa,Yemen,Dec,12.4

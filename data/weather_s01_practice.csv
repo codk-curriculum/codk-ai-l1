@@ -1,0 +1,10 @@
+city,month,avg_temp_c,rain_days,sunshine_hours
+Cairo,Jan,14.4,1.3,213
+Cairo,Mar,18.3,1.2,269
+Cairo,May,25.6,0.6,324
+Cairo,Jul,29.1,0.7,363
+Cairo,Sep,27.6,0.7,311
+Cairo,Nov,20.0,0.6,248
+Dubai,Jan,19.9,2.8,253
+Dubai,Mar,23.6,3.4,288
+Dubai,Nov,25.9,1.9,268

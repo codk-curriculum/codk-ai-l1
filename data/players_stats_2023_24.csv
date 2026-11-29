@@ -1,0 +1,201 @@
+name,club,position,age,matches,minutes,goals,assists,yellow_cards
+Ben White,Arsenal,Defender,25,37,2988,4,4,8
+Bukayo Saka,Arsenal,Forward,21,35,2919,16,9,4
+David Raya,Arsenal,Goalkeeper,27,32,2880,0,0,2
+Declan Rice,Arsenal,Midfielder,24,38,3225,7,8,5
+Gabriel Magalhães,Arsenal,Defender,25,36,3044,4,0,4
+Gabriel Martinelli,Arsenal,Forward,22,35,2019,6,4,1
+Kai Havertz,Arsenal,Midfielder,24,37,2634,13,7,11
+Martin Ødegaard,Arsenal,Midfielder,24,35,3091,8,10,2
+Oleksandr Zinchenko,Arsenal,Defender,26,27,1722,1,2,2
+William Saliba,Arsenal,Defender,22,38,3420,2,1,4
+Diego Carlos,Aston Villa,Defender,30,27,1816,0,0,4
+Douglas Luiz,Aston Villa,Midfielder,25,35,2993,9,5,12
+Emiliano Martínez,Aston Villa,Goalkeeper,30,34,3015,0,0,4
+Ezri Konsa,Aston Villa,Defender,25,35,3069,1,0,5
+John McGinn,Aston Villa,Midfielder,28,35,2999,6,4,9
+Leon Bailey,Aston Villa,Midfielder,25,35,2068,10,9,5
+Lucas Digne,Aston Villa,Defender,30,33,2410,1,3,7
+Matty Cash,Aston Villa,Defender,25,29,2142,2,2,8
+Moussa Diaby,Aston Villa,Forward,24,38,2174,6,8,1
+Ollie Watkins,Aston Villa,Forward,27,37,3217,19,13,4
+Pau Torres,Aston Villa,Defender,26,29,2464,2,0,1
+Adam Smith,Bournemouth,Defender,32,28,2150,0,2,6
+Antoine Semenyo,Bournemouth,Forward,23,33,2105,8,2,6
+Dominic Solanke,Bournemouth,Forward,25,38,3325,19,3,3
+Illia Zabarnyi,Bournemouth,Defender,20,37,3330,1,0,5
+Justin Kluivert,Bournemouth,Midfielder,24,32,1916,7,1,5
+Lewis Cook,Bournemouth,Midfielder,26,33,2786,0,3,5
+Marcos Senesi,Bournemouth,Defender,26,31,2242,4,5,13
+Marcus Tavernier,Bournemouth,Forward,24,30,2118,3,4,3
+Milos Kerkez,Bournemouth,Defender,19,28,1970,0,1,4
+Neto,Bournemouth,Goalkeeper,34,32,2880,0,0,5
+Ryan Christie,Bournemouth,Midfielder,28,37,2907,0,5,6
+Bryan Mbeumo,Brentford,Forward,23,25,1960,9,6,2
+Christian Nørgaard,Brentford,Midfielder,29,31,2505,2,1,8
+Ethan Pinnock,Brentford,Defender,30,29,2521,2,0,1
+Kristoffer Ajer,Brentford,Defender,25,28,1832,2,1,5
+Mads Roerslev,Brentford,Defender,24,34,1985,1,2,1
+Mark Flekken,Brentford,Goalkeeper,30,37,3285,0,1,3
+Mathias Jensen,Brentford,Midfielder,27,32,2204,3,3,5
+Nathan Collins,Brentford,Defender,22,32,2652,1,1,3
+Vitaly Janelt,Brentford,Midfielder,25,38,3054,1,3,8
+Yoane Wissa,Brentford,Forward,26,34,2493,12,3,7
+Bart Verbruggen,Brighton,Goalkeeper,20,21,1890,0,0,3
+Billy Gilmour,Brighton,Midfielder,22,30,2120,0,1,8
+Jan Paul van Hecke,Brighton,Defender,23,28,2369,0,0,4
+João Pedro,Brighton,Forward,21,31,2045,9,3,2
+Lewis Dunk,Brighton,Defender,31,33,2869,3,1,7
+Pascal Groß,Brighton,Midfielder,32,36,3114,4,10,6
+Simon Adingra,Brighton,Forward,21,31,2222,6,1,3
+Charlie Taylor,Burnley,Defender,29,28,2331,1,1,8
+Dara O'Shea,Burnley,Defender,24,33,2892,3,4,5
+James Trafford,Burnley,Goalkeeper,20,28,2520,0,0,2
+Josh Brownhill,Burnley,Midfielder,27,33,2252,4,2,4
+Josh Cullen,Burnley,Midfielder,27,25,2057,2,3,9
+Lyle Foster,Burnley,Forward,22,24,1899,5,3,0
+Sander Berge,Burnley,Midfielder,25,37,3005,1,2,10
+Vitinho,Burnley,Defender,24,32,2314,0,2,1
+Wilson Odobert,Burnley,Midfielder,18,29,2098,3,2,3
+Zeki Amdouni,Burnley,Forward,22,34,1953,5,1,2
+Axel Disasi,Chelsea,Defender,25,31,2579,2,0,6
+Cole Palmer,Chelsea,Forward,21,33,2607,22,11,7
+Conor Gallagher,Chelsea,Midfielder,23,37,3128,5,7,9
+Enzo Fernández,Chelsea,Midfielder,22,28,2209,3,2,7
+Levi Colwill,Chelsea,Defender,20,23,1797,1,1,2
+Malo Gusto,Chelsea,Defender,20,27,1751,0,6,7
+Marc Cucurella,Chelsea,Defender,25,21,1782,0,2,10
+Moisés Caicedo,Chelsea,Midfielder,21,35,2866,1,3,11
+Nicolas Jackson,Chelsea,Forward,22,35,2799,14,5,10
+Raheem Sterling,Chelsea,Forward,28,31,1978,8,4,7
+Thiago Silva,Chelsea,Defender,38,31,2527,3,1,4
+Đorđe Petrović,Chelsea,Goalkeeper,23,23,1987,0,0,2
+Chris Richards,Crystal Palace,Defender,23,26,2094,1,1,3
+Eberechi Eze,Crystal Palace,Midfielder,25,27,2055,11,4,3
+Jean-Philippe Mateta,Crystal Palace,Forward,26,35,2282,16,5,3
+Jefferson Lerma,Crystal Palace,Midfielder,28,28,2400,1,1,8
+Joachim Andersen,Crystal Palace,Defender,27,38,3415,2,3,7
+Joel Ward,Crystal Palace,Defender,33,26,1980,0,1,4
+Jordan Ayew,Crystal Palace,Forward,31,35,2543,4,7,9
+Marc Guéhi,Crystal Palace,Defender,23,25,2021,0,1,2
+Sam Johnstone,Crystal Palace,Goalkeeper,30,20,1796,0,0,1
+Tyrick Mitchell,Crystal Palace,Defender,23,37,3204,2,3,6
+Will Hughes,Crystal Palace,Midfielder,28,30,1891,0,1,6
+Abdoulaye Doucouré,Everton,Forward,30,32,2629,7,1,7
+Amadou Onana,Everton,Midfielder,21,30,2091,2,0,5
+Ashley Young,Everton,Defender,38,31,2280,0,0,7
+Dominic Calvert-Lewin,Everton,Forward,26,32,2171,7,2,2
+Dwight McNeil,Everton,Midfielder,23,35,2892,3,6,2
+Idrissa Gana Gueye,Everton,Midfielder,33,25,1884,4,0,8
+Jack Harrison,Everton,Midfielder,26,29,2214,3,3,1
+James Garner,Everton,Midfielder,22,37,3004,1,2,7
+James Tarkowski,Everton,Defender,30,38,3419,1,1,11
+Jarrad Branthwaite,Everton,Defender,21,35,3116,3,0,8
+Jordan Pickford,Everton,Goalkeeper,29,38,3420,0,0,5
+Vitaliy Mykolenko,Everton,Defender,24,28,2469,2,0,1
+Alex Iwobi,Fulham,Forward,27,30,2192,5,2,2
+Andreas Pereira,Fulham,Midfielder,27,37,2613,3,7,6
+Antonee Robinson,Fulham,Defender,25,37,3265,0,6,6
+Bernd Leno,Fulham,Goalkeeper,31,38,3420,0,0,3
+Calvin Bassey,Fulham,Defender,23,29,2303,1,0,6
+João Palhinha,Fulham,Midfielder,28,33,2699,4,1,13
+Timothy Castagne,Fulham,Defender,27,34,2634,1,3,3
+Willian,Fulham,Forward,34,31,2053,4,2,1
+Alexis Mac Allister,Liverpool,Midfielder,24,33,2599,5,5,7
+Alisson,Liverpool,Goalkeeper,30,28,2520,0,0,1
+Darwin Núñez,Liverpool,Forward,24,36,2047,11,8,9
+Dominik Szoboszlai,Liverpool,Midfielder,22,33,2104,3,2,1
+Joe Gomez,Liverpool,Defender,26,32,1786,0,1,5
+Luis Díaz,Liverpool,Forward,26,37,2629,8,5,3
+Mohamed Salah,Liverpool,Forward,31,32,2534,18,10,2
+Trent Alexander-Arnold,Liverpool,Defender,24,28,2155,3,4,6
+Virgil van Dijk,Liverpool,Defender,32,36,3177,2,2,3
+Wataru Endo,Liverpool,Midfielder,30,29,1722,1,0,10
+Alfie Doughty,Luton Town,Defender,23,37,2925,2,8,5
+Carlton Morris,Luton Town,Forward,27,38,2862,11,4,4
+Chiedozie Ogbene,Luton Town,Midfielder,26,30,1995,4,1,1
+Gabriel Osho,Luton Town,Defender,24,21,1846,2,0,3
+Issa Kaboré,Luton Town,Defender,22,24,1729,0,2,7
+Ross Barkley,Luton Town,Midfielder,29,32,2618,5,4,6
+Tahith Chong,Luton Town,Midfielder,23,33,1982,4,0,4
+Teden Mengi,Luton Town,Defender,21,30,2469,1,0,3
+Thomas Kaminski,Luton Town,Goalkeeper,30,38,3405,0,0,3
+Bernardo Silva,Manchester City,Midfielder,28,33,2578,6,9,8
+Ederson,Manchester City,Goalkeeper,29,33,2785,0,0,5
+Erling Haaland,Manchester City,Forward,23,31,2552,27,5,1
+Joško Gvardiol,Manchester City,Defender,21,28,2328,4,1,3
+Julián Álvarez,Manchester City,Midfielder,23,36,2647,11,8,2
+Kyle Walker,Manchester City,Defender,33,32,2767,0,4,2
+Manuel Akanji,Manchester City,Defender,28,30,2511,2,0,4
+Nathan Aké,Manchester City,Defender,28,29,2042,2,2,0
+Phil Foden,Manchester City,Forward,23,35,2857,19,8,2
+Rodri,Manchester City,Midfielder,27,34,2931,8,9,8
+Rúben Dias,Manchester City,Defender,26,30,2559,0,0,0
+Aaron Wan-Bissaka,Manchester Utd,Defender,25,22,1780,0,2,4
+Alejandro Garnacho,Manchester Utd,Forward,19,36,2565,7,4,4
+André Onana,Manchester Utd,Goalkeeper,27,38,3420,0,0,5
+Bruno Fernandes,Manchester Utd,Midfielder,28,35,3118,10,8,9
+Casemiro,Manchester Utd,Midfielder,31,25,1982,1,2,7
+Diogo Dalot,Manchester Utd,Defender,24,36,3174,2,3,6
+Kobbie Mainoo,Manchester Utd,Midfielder,18,24,1924,3,1,3
+Marcus Rashford,Manchester Utd,Forward,25,33,2271,7,2,2
+Rasmus Højlund,Manchester Utd,Forward,20,30,2158,10,2,2
+Scott McTominay,Manchester Utd,Midfielder,26,32,1901,7,1,2
+Alexander Isak,Newcastle Utd,Forward,23,30,2255,21,2,1
+Anthony Gordon,Newcastle Utd,Forward,22,35,2890,11,10,12
+Bruno Guimarães,Newcastle Utd,Midfielder,25,37,3263,7,8,9
+Dan Burn,Newcastle Utd,Defender,31,33,2726,2,2,4
+Fabian Schär,Newcastle Utd,Defender,31,36,3054,4,1,5
+Kieran Trippier,Newcastle Utd,Defender,32,28,2236,1,10,5
+Martin Dúbravka,Newcastle Utd,Goalkeeper,34,23,1985,0,0,1
+Miguel Almirón,Newcastle Utd,Forward,29,33,1937,3,1,2
+Sean Longstaff,Newcastle Utd,Midfielder,25,35,2747,6,2,7
+Anthony Elanga,Nott'ham Forest,Forward,21,36,2433,5,9,1
+Callum Hudson-Odoi,Nott'ham Forest,Forward,22,29,1854,8,1,0
+Chris Wood,Nott'ham Forest,Forward,31,31,1812,14,1,0
+Danilo,Nott'ham Forest,Midfielder,22,29,1792,2,2,4
+Morgan Gibbs-White,Nott'ham Forest,Midfielder,23,37,3156,5,10,9
+Murillo,Nott'ham Forest,Defender,21,32,2789,0,2,5
+Ryan Yates,Nott'ham Forest,Midfielder,25,35,1992,1,1,6
+Anel Ahmedhodžić,Sheffield Utd,Defender,24,31,2649,2,0,11
+Auston Trusty,Sheffield Utd,Defender,24,32,2572,0,0,4
+Cameron Archer,Sheffield Utd,Forward,22,29,1832,4,1,1
+Gustavo Hamer,Sheffield Utd,Midfielder,26,36,2910,4,6,9
+Jack Robinson,Sheffield Utd,Defender,29,34,2885,1,1,10
+James Mcatee,Sheffield Utd,Midfielder,20,30,1822,3,3,2
+Jayden Bogle,Sheffield Utd,Defender,23,34,2788,3,0,9
+Vinicius Souza,Sheffield Utd,Midfielder,24,36,2668,1,0,3
+Wes Foderingham,Sheffield Utd,Goalkeeper,32,30,2649,0,0,2
+Brennan Johnson,Tottenham,Forward,22,32,2085,5,10,3
+Cristian Romero,Tottenham,Defender,25,33,2790,5,0,7
+Dejan Kulusevski,Tottenham,Forward,23,36,2762,8,3,7
+Destiny Udogie,Tottenham,Defender,20,28,2391,2,3,7
+Guglielmo Vicario,Tottenham,Goalkeeper,26,38,3420,0,0,2
+James Maddison,Tottenham,Midfielder,26,28,2135,4,9,5
+Micky van de Ven,Tottenham,Defender,22,27,2339,3,0,5
+Pape Matar Sarr,Tottenham,Midfielder,20,34,2069,3,3,9
+Pedro Porro,Tottenham,Defender,23,35,3089,3,7,3
+Son Heung-min,Tottenham,Forward,31,35,2934,17,10,1
+Yves Bissouma,Tottenham,Midfielder,26,28,2068,0,0,10
+Alphonse Areola,West Ham,Goalkeeper,30,31,2699,0,0,1
+Edson Álvarez,West Ham,Midfielder,25,31,2377,1,1,11
+Emerson Palmieri,West Ham,Defender,28,36,3137,1,2,10
+James Ward-Prowse,West Ham,Midfielder,28,37,3001,7,7,4
+Jarrod Bowen,West Ham,Forward,26,34,3019,16,6,2
+Kurt Zouma,West Ham,Defender,28,33,2838,3,0,3
+Lucas Paquetá,West Ham,Forward,25,31,2622,4,6,10
+Mohammed Kudus,West Ham,Forward,22,33,2484,8,6,6
+Nayef Aguerd,West Ham,Defender,27,21,1857,1,0,3
+Tomáš Souček,West Ham,Midfielder,28,37,2870,7,2,7
+Vladimír Coufal,West Ham,Defender,30,36,3132,0,7,7
+Craig Dawson,Wolves,Defender,33,25,2209,1,1,7
+Hwang Hee-chan,Wolves,Forward,27,29,2119,12,3,6
+José Sá,Wolves,Goalkeeper,30,35,3037,0,1,1
+João Gomes,Wolves,Midfielder,22,34,2649,2,1,11
+Mario Lemina,Wolves,Midfielder,29,35,2968,4,1,12
+Matheus Cunha,Wolves,Forward,24,32,2440,12,7,9
+Max Kilman,Wolves,Defender,26,38,3420,2,0,7
+Nélson Semedo,Wolves,Defender,29,36,3084,0,1,10
+Pablo Sarabia,Wolves,Midfielder,31,30,1745,4,7,5
+Rayan Aït-Nouri,Wolves,Defender,22,33,2329,2,1,7
+Toti Gomes,Wolves,Defender,24,35,2772,1,3,7

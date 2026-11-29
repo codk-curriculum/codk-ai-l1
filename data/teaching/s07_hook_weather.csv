@@ -1,0 +1,37 @@
+city,country,month,avg_temp_c,sunshine_hours
+cairo,Egypt,Jan,13.6,229.4
+cairo,Egypt,Feb,14.9,234.9
+Cairo ,Egypt,Mar,16.9,279.0
+Cairo,Egypt,Apr,21.2,306.0
+Cairo,Egypt,May,24.5,331.7
+Cairo,Egypt,Jun,27.3,363.0
+Cairo,Egypt,Jul,27.6,372.0
+Cairo,Egypt,Aug,27.4,356.5
+Cairo,Egypt,Sep,26.0,318.0
+Cairo ,Egypt,Oct,23.3,294.5
+CAIRO,Egypt,Nov,18.9,246.0
+CAIRO,Egypt,Dec,15.0,210.8
+Riyadh,Saudi Arabia,Jan,14.0,212.4
+Riyadh,Saudi Arabia,Feb,16.7,226.6
+Riyadh,Saudi Arabia,Mar,21.0,219.8
+Riyadh,Saudi Arabia,Apr,26.4,242.3
+Riyadh,Saudi Arabia,May,32.2,287.7
+Riyadh,Saudi Arabia,Jun,35.2,328.2
+Riyadh,Saudi Arabia,Jul,3630,332.1
+Riyadh,Saudi Arabia,Aug,36.0,309.2
+Riyadh,Saudi Arabia,Sep,32.8,271.6
+Riyadh,Saudi Arabia,Oct,27.5,311.4
+Riyadh,Saudi Arabia,Nov,20.4,269.2
+Riyadh,Saudi Arabia,Dec,15.4,214.3
+Dubai,United Arab Emirates,Jan,18.7,254.2
+Dubai,United Arab Emirates,Feb,19.3,229.6
+Dubai,United Arab Emirates,Mar,22.3,254.2
+Dubai,United Arab Emirates,Apr,26.1,294.0
+Dubai,United Arab Emirates,May,29.9,344.1
+Dubai,United Arab Emirates,Jun,32.2,342.0
+Dubai,United Arab Emirates,Jul,34.4,322.4
+Dubai,United Arab Emirates,Aug,34.4,316.2
+Dubai,United Arab Emirates,Sep,32.1,309.0
+Dubai,United Arab Emirates,Oct,28.7,303.8
+Dubai,United Arab Emirates,Nov,24.3,285.0
+Dubai,United Arab Emirates,Dec,20.6,254.2

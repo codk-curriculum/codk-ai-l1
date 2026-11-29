@@ -1,0 +1,761 @@
+matchweek,team,opponent,home_away,goals_for,goals_against,points,points_so_far
+1,Arsenal,Nott'ham Forest,home,2,1,3,3
+2,Arsenal,Crystal Palace,away,1,0,3,6
+3,Arsenal,Fulham,home,2,2,1,7
+4,Arsenal,Manchester Utd,home,3,1,3,10
+5,Arsenal,Everton,away,1,0,3,13
+6,Arsenal,Tottenham,home,2,2,1,14
+7,Arsenal,Bournemouth,away,4,0,3,17
+8,Arsenal,Manchester City,home,1,0,3,20
+9,Arsenal,Chelsea,away,2,2,1,21
+10,Arsenal,Sheffield Utd,home,5,0,3,24
+11,Arsenal,Newcastle Utd,away,0,1,0,24
+12,Arsenal,Burnley,home,3,1,3,27
+13,Arsenal,Brentford,away,1,0,3,30
+14,Arsenal,Wolves,home,2,1,3,33
+15,Arsenal,Luton Town,away,4,3,3,36
+16,Arsenal,Aston Villa,away,0,1,0,36
+17,Arsenal,Brighton,home,2,0,3,39
+18,Arsenal,Liverpool,away,1,1,1,40
+19,Arsenal,West Ham,home,0,2,0,40
+20,Arsenal,Fulham,away,1,2,0,40
+21,Arsenal,Crystal Palace,home,5,0,3,43
+22,Arsenal,Nott'ham Forest,away,2,1,3,46
+23,Arsenal,Liverpool,home,3,1,3,49
+24,Arsenal,West Ham,away,6,0,3,52
+25,Arsenal,Burnley,away,5,0,3,55
+26,Arsenal,Newcastle Utd,home,4,1,3,58
+27,Arsenal,Sheffield Utd,away,6,0,3,61
+28,Arsenal,Brentford,home,2,1,3,64
+29,Arsenal,Chelsea,home,5,0,3,67
+30,Arsenal,Manchester City,away,0,0,1,68
+31,Arsenal,Luton Town,home,2,0,3,71
+32,Arsenal,Brighton,away,3,0,3,74
+33,Arsenal,Aston Villa,home,0,2,0,74
+34,Arsenal,Wolves,away,2,0,3,77
+35,Arsenal,Tottenham,away,3,2,3,80
+36,Arsenal,Bournemouth,home,3,0,3,83
+37,Arsenal,Manchester Utd,away,1,0,3,86
+38,Arsenal,Everton,home,2,1,3,89
+1,Aston Villa,Newcastle Utd,away,1,5,0,0
+2,Aston Villa,Everton,home,4,0,3,3
+3,Aston Villa,Burnley,away,3,1,3,6
+4,Aston Villa,Liverpool,away,0,3,0,6
+5,Aston Villa,Crystal Palace,home,3,1,3,9
+6,Aston Villa,Chelsea,away,1,0,3,12
+7,Aston Villa,Brighton,home,6,1,3,15
+8,Aston Villa,Wolves,away,1,1,1,16
+9,Aston Villa,West Ham,home,4,1,3,19
+10,Aston Villa,Luton Town,home,3,1,3,22
+11,Aston Villa,Nott'ham Forest,away,0,2,0,22
+12,Aston Villa,Fulham,home,3,1,3,25
+13,Aston Villa,Tottenham,away,2,1,3,28
+14,Aston Villa,Bournemouth,away,2,2,1,29
+15,Aston Villa,Manchester City,home,1,0,3,32
+16,Aston Villa,Arsenal,home,1,0,3,35
+17,Aston Villa,Brentford,away,2,1,3,38
+18,Aston Villa,Sheffield Utd,home,1,1,1,39
+19,Aston Villa,Manchester Utd,away,2,3,0,39
+20,Aston Villa,Burnley,home,3,2,3,42
+21,Aston Villa,Everton,away,0,0,1,43
+22,Aston Villa,Newcastle Utd,home,1,3,0,43
+23,Aston Villa,Sheffield Utd,away,5,0,3,46
+24,Aston Villa,Manchester Utd,home,1,2,0,46
+25,Aston Villa,Fulham,away,2,1,3,49
+26,Aston Villa,Nott'ham Forest,home,4,2,3,52
+27,Aston Villa,Luton Town,away,3,2,3,55
+28,Aston Villa,Tottenham,home,0,4,0,55
+29,Aston Villa,West Ham,away,1,1,1,56
+30,Aston Villa,Wolves,home,2,0,3,59
+31,Aston Villa,Manchester City,away,1,4,0,59
+32,Aston Villa,Brentford,home,3,3,1,60
+33,Aston Villa,Arsenal,away,2,0,3,63
+34,Aston Villa,Bournemouth,home,3,1,3,66
+35,Aston Villa,Chelsea,home,2,2,1,67
+36,Aston Villa,Brighton,away,0,1,0,67
+37,Aston Villa,Liverpool,home,3,3,1,68
+38,Aston Villa,Crystal Palace,away,0,5,0,68
+1,Bournemouth,West Ham,home,1,1,1,1
+2,Bournemouth,Liverpool,away,1,3,0,1
+3,Bournemouth,Tottenham,home,0,2,0,1
+4,Bournemouth,Brentford,away,2,2,1,2
+5,Bournemouth,Chelsea,home,0,0,1,3
+6,Bournemouth,Brighton,away,1,3,0,3
+7,Bournemouth,Arsenal,home,0,4,0,3
+8,Bournemouth,Everton,away,0,3,0,3
+9,Bournemouth,Wolves,home,1,2,0,3
+10,Bournemouth,Burnley,home,2,1,3,6
+11,Bournemouth,Manchester City,away,1,6,0,6
+12,Bournemouth,Newcastle Utd,home,2,0,3,9
+13,Bournemouth,Sheffield Utd,away,3,1,3,12
+14,Bournemouth,Aston Villa,home,2,2,1,13
+15,Bournemouth,Crystal Palace,away,2,0,3,16
+16,Bournemouth,Manchester Utd,away,3,0,3,19
+17,Bournemouth,Luton Town,home,4,3,3,22
+18,Bournemouth,Nott'ham Forest,away,3,2,3,25
+19,Bournemouth,Fulham,home,3,0,3,28
+20,Bournemouth,Tottenham,away,1,3,0,28
+21,Bournemouth,Liverpool,home,0,4,0,28
+22,Bournemouth,West Ham,away,1,1,1,29
+23,Bournemouth,Nott'ham Forest,home,1,1,1,30
+24,Bournemouth,Fulham,away,1,3,0,30
+25,Bournemouth,Newcastle Utd,away,2,2,1,31
+26,Bournemouth,Manchester City,home,0,1,0,31
+27,Bournemouth,Burnley,away,2,0,3,34
+28,Bournemouth,Sheffield Utd,home,2,2,1,35
+29,Bournemouth,Wolves,away,1,0,3,38
+30,Bournemouth,Everton,home,2,1,3,41
+31,Bournemouth,Crystal Palace,home,1,0,3,44
+32,Bournemouth,Luton Town,away,1,2,0,44
+33,Bournemouth,Manchester Utd,home,2,2,1,45
+34,Bournemouth,Aston Villa,away,1,3,0,45
+35,Bournemouth,Brighton,home,3,0,3,48
+36,Bournemouth,Arsenal,away,0,3,0,48
+37,Bournemouth,Brentford,home,1,2,0,48
+38,Bournemouth,Chelsea,away,1,2,0,48
+1,Brentford,Tottenham,home,2,2,1,1
+2,Brentford,Fulham,away,3,0,3,4
+3,Brentford,Crystal Palace,home,1,1,1,5
+4,Brentford,Bournemouth,home,2,2,1,6
+5,Brentford,Newcastle Utd,away,0,1,0,6
+6,Brentford,Everton,home,1,3,0,6
+7,Brentford,Nott'ham Forest,away,1,1,1,7
+8,Brentford,Manchester Utd,away,1,2,0,7
+9,Brentford,Burnley,home,3,0,3,10
+10,Brentford,Chelsea,away,2,0,3,13
+11,Brentford,West Ham,home,3,2,3,16
+12,Brentford,Liverpool,away,0,3,0,16
+13,Brentford,Arsenal,home,0,1,0,16
+14,Brentford,Luton Town,home,3,1,3,19
+15,Brentford,Brighton,away,1,2,0,19
+16,Brentford,Sheffield Utd,away,0,1,0,19
+17,Brentford,Aston Villa,home,1,2,0,19
+18,Brentford,Manchester City,away,0,1,0,19
+19,Brentford,Wolves,home,1,4,0,19
+20,Brentford,Crystal Palace,away,1,3,0,19
+21,Brentford,Nott'ham Forest,home,3,2,3,22
+22,Brentford,Tottenham,away,2,3,0,22
+23,Brentford,Manchester City,home,1,3,0,22
+24,Brentford,Wolves,away,2,0,3,25
+25,Brentford,Liverpool,home,1,4,0,25
+26,Brentford,West Ham,away,2,4,0,25
+27,Brentford,Chelsea,home,2,2,1,26
+28,Brentford,Arsenal,away,1,2,0,26
+29,Brentford,Burnley,away,1,2,0,26
+30,Brentford,Manchester Utd,home,1,1,1,27
+31,Brentford,Brighton,home,0,0,1,28
+32,Brentford,Aston Villa,away,3,3,1,29
+33,Brentford,Sheffield Utd,home,2,0,3,32
+34,Brentford,Luton Town,away,5,1,3,35
+35,Brentford,Everton,away,0,1,0,35
+36,Brentford,Fulham,home,0,0,1,36
+37,Brentford,Bournemouth,away,2,1,3,39
+38,Brentford,Newcastle Utd,home,2,4,0,39
+1,Brighton,Luton Town,home,4,1,3,3
+2,Brighton,Wolves,away,4,1,3,6
+3,Brighton,West Ham,home,1,3,0,6
+4,Brighton,Newcastle Utd,home,3,1,3,9
+5,Brighton,Manchester Utd,away,3,1,3,12
+6,Brighton,Bournemouth,home,3,1,3,15
+7,Brighton,Aston Villa,away,1,6,0,15
+8,Brighton,Liverpool,home,2,2,1,16
+9,Brighton,Manchester City,away,1,2,0,16
+10,Brighton,Fulham,home,1,1,1,17
+11,Brighton,Everton,away,1,1,1,18
+12,Brighton,Sheffield Utd,home,1,1,1,19
+13,Brighton,Nott'ham Forest,away,3,2,3,22
+14,Brighton,Chelsea,away,2,3,0,22
+15,Brighton,Brentford,home,2,1,3,25
+16,Brighton,Burnley,home,1,1,1,26
+17,Brighton,Arsenal,away,0,2,0,26
+18,Brighton,Crystal Palace,away,1,1,1,27
+19,Brighton,Tottenham,home,4,2,3,30
+20,Brighton,West Ham,away,0,0,1,31
+21,Brighton,Wolves,home,0,0,1,32
+22,Brighton,Luton Town,away,0,4,0,32
+23,Brighton,Crystal Palace,home,4,1,3,35
+24,Brighton,Tottenham,away,1,2,0,35
+25,Brighton,Sheffield Utd,away,5,0,3,38
+26,Brighton,Everton,home,1,1,1,39
+27,Brighton,Fulham,away,0,3,0,39
+28,Brighton,Nott'ham Forest,home,1,0,3,42
+29,Brighton,Manchester City,home,0,4,0,42
+30,Brighton,Liverpool,away,1,2,0,42
+31,Brighton,Brentford,away,0,0,1,43
+32,Brighton,Arsenal,home,0,3,0,43
+33,Brighton,Burnley,away,1,1,1,44
+34,Brighton,Chelsea,home,1,2,0,44
+35,Brighton,Bournemouth,away,0,3,0,44
+36,Brighton,Aston Villa,home,1,0,3,47
+37,Brighton,Newcastle Utd,away,1,1,1,48
+38,Brighton,Manchester Utd,home,0,2,0,48
+1,Burnley,Manchester City,home,0,3,0,0
+2,Burnley,Luton Town,away,2,1,3,3
+3,Burnley,Aston Villa,home,1,3,0,3
+4,Burnley,Tottenham,home,2,5,0,3
+5,Burnley,Nott'ham Forest,away,1,1,1,4
+6,Burnley,Manchester Utd,home,0,1,0,4
+7,Burnley,Newcastle Utd,away,0,2,0,4
+8,Burnley,Chelsea,home,1,4,0,4
+9,Burnley,Brentford,away,0,3,0,4
+10,Burnley,Bournemouth,away,1,2,0,4
+11,Burnley,Crystal Palace,home,0,2,0,4
+12,Burnley,Arsenal,away,1,3,0,4
+13,Burnley,West Ham,home,1,2,0,4
+14,Burnley,Sheffield Utd,home,5,0,3,7
+15,Burnley,Wolves,away,0,1,0,7
+16,Burnley,Brighton,away,1,1,1,8
+17,Burnley,Everton,home,0,2,0,8
+18,Burnley,Fulham,away,2,0,3,11
+19,Burnley,Liverpool,home,0,2,0,11
+20,Burnley,Aston Villa,away,2,3,0,11
+21,Burnley,Luton Town,home,1,1,1,12
+22,Burnley,Manchester City,away,1,3,0,12
+23,Burnley,Fulham,home,2,2,1,13
+24,Burnley,Liverpool,away,1,3,0,13
+25,Burnley,Arsenal,home,0,5,0,13
+26,Burnley,Crystal Palace,away,0,3,0,13
+27,Burnley,Bournemouth,home,0,2,0,13
+28,Burnley,West Ham,away,2,2,1,14
+29,Burnley,Brentford,home,2,1,3,17
+30,Burnley,Chelsea,away,2,2,1,18
+31,Burnley,Wolves,home,1,1,1,19
+32,Burnley,Everton,away,0,1,0,19
+33,Burnley,Brighton,home,1,1,1,20
+34,Burnley,Sheffield Utd,away,4,1,3,23
+35,Burnley,Manchester Utd,away,1,1,1,24
+36,Burnley,Newcastle Utd,home,1,4,0,24
+37,Burnley,Tottenham,away,1,2,0,24
+38,Burnley,Nott'ham Forest,home,1,2,0,24
+1,Chelsea,Liverpool,home,1,1,1,1
+2,Chelsea,West Ham,away,1,3,0,1
+3,Chelsea,Luton Town,home,3,0,3,4
+4,Chelsea,Nott'ham Forest,home,0,1,0,4
+5,Chelsea,Bournemouth,away,0,0,1,5
+6,Chelsea,Aston Villa,home,0,1,0,5
+7,Chelsea,Fulham,away,2,0,3,8
+8,Chelsea,Burnley,away,4,1,3,11
+9,Chelsea,Arsenal,home,2,2,1,12
+10,Chelsea,Brentford,home,0,2,0,12
+11,Chelsea,Tottenham,away,4,1,3,15
+12,Chelsea,Manchester City,home,4,4,1,16
+13,Chelsea,Newcastle Utd,away,1,4,0,16
+14,Chelsea,Brighton,home,3,2,3,19
+15,Chelsea,Manchester Utd,away,1,2,0,19
+16,Chelsea,Everton,away,0,2,0,19
+17,Chelsea,Sheffield Utd,home,2,0,3,22
+18,Chelsea,Wolves,away,1,2,0,22
+19,Chelsea,Crystal Palace,home,2,1,3,25
+20,Chelsea,Luton Town,away,3,2,3,28
+21,Chelsea,Fulham,home,1,0,3,31
+22,Chelsea,Liverpool,away,1,4,0,31
+23,Chelsea,Wolves,home,2,4,0,31
+24,Chelsea,Crystal Palace,away,3,1,3,34
+25,Chelsea,Manchester City,away,1,1,1,35
+26,Chelsea,Tottenham,home,2,0,3,38
+27,Chelsea,Brentford,away,2,2,1,39
+28,Chelsea,Newcastle Utd,home,3,2,3,42
+29,Chelsea,Arsenal,away,0,5,0,42
+30,Chelsea,Burnley,home,2,2,1,43
+31,Chelsea,Manchester Utd,home,4,3,3,46
+32,Chelsea,Sheffield Utd,away,2,2,1,47
+33,Chelsea,Everton,home,6,0,3,50
+34,Chelsea,Brighton,away,2,1,3,53
+35,Chelsea,Aston Villa,away,2,2,1,54
+36,Chelsea,West Ham,home,5,0,3,57
+37,Chelsea,Nott'ham Forest,away,3,2,3,60
+38,Chelsea,Bournemouth,home,2,1,3,63
+1,Crystal Palace,Sheffield Utd,away,1,0,3,3
+2,Crystal Palace,Arsenal,home,0,1,0,3
+3,Crystal Palace,Brentford,away,1,1,1,4
+4,Crystal Palace,Wolves,home,3,2,3,7
+5,Crystal Palace,Aston Villa,away,1,3,0,7
+6,Crystal Palace,Fulham,home,0,0,1,8
+7,Crystal Palace,Manchester Utd,away,1,0,3,11
+8,Crystal Palace,Nott'ham Forest,home,0,0,1,12
+9,Crystal Palace,Newcastle Utd,away,0,4,0,12
+10,Crystal Palace,Tottenham,home,1,2,0,12
+11,Crystal Palace,Burnley,away,2,0,3,15
+12,Crystal Palace,Everton,home,2,3,0,15
+13,Crystal Palace,Luton Town,away,1,2,0,15
+14,Crystal Palace,West Ham,away,1,1,1,16
+15,Crystal Palace,Bournemouth,home,0,2,0,16
+16,Crystal Palace,Liverpool,home,1,2,0,16
+17,Crystal Palace,Manchester City,away,2,2,1,17
+18,Crystal Palace,Brighton,home,1,1,1,18
+19,Crystal Palace,Chelsea,away,1,2,0,18
+20,Crystal Palace,Brentford,home,3,1,3,21
+21,Crystal Palace,Arsenal,away,0,5,0,21
+22,Crystal Palace,Sheffield Utd,home,3,2,3,24
+23,Crystal Palace,Brighton,away,1,4,0,24
+24,Crystal Palace,Chelsea,home,1,3,0,24
+25,Crystal Palace,Everton,away,1,1,1,25
+26,Crystal Palace,Burnley,home,3,0,3,28
+27,Crystal Palace,Tottenham,away,1,3,0,28
+28,Crystal Palace,Luton Town,home,1,1,1,29
+29,Crystal Palace,Newcastle Utd,home,2,0,3,32
+30,Crystal Palace,Nott'ham Forest,away,1,1,1,33
+31,Crystal Palace,Bournemouth,away,0,1,0,33
+32,Crystal Palace,Manchester City,home,2,4,0,33
+33,Crystal Palace,Liverpool,away,1,0,3,36
+34,Crystal Palace,West Ham,home,5,2,3,39
+35,Crystal Palace,Fulham,away,1,1,1,40
+36,Crystal Palace,Manchester Utd,home,4,0,3,43
+37,Crystal Palace,Wolves,away,3,1,3,46
+38,Crystal Palace,Aston Villa,home,5,0,3,49
+1,Everton,Fulham,home,0,1,0,0
+2,Everton,Aston Villa,away,0,4,0,0
+3,Everton,Wolves,home,0,1,0,0
+4,Everton,Sheffield Utd,away,2,2,1,1
+5,Everton,Arsenal,home,0,1,0,1
+6,Everton,Brentford,away,3,1,3,4
+7,Everton,Luton Town,home,1,2,0,4
+8,Everton,Bournemouth,home,3,0,3,7
+9,Everton,Liverpool,away,0,2,0,7
+10,Everton,West Ham,away,1,0,3,10
+11,Everton,Brighton,home,1,1,1,11
+12,Everton,Crystal Palace,away,3,2,3,14
+13,Everton,Manchester Utd,home,0,3,0,14
+14,Everton,Nott'ham Forest,away,1,0,3,17
+15,Everton,Newcastle Utd,home,3,0,3,20
+16,Everton,Chelsea,home,2,0,3,23
+17,Everton,Burnley,away,2,0,3,26
+18,Everton,Tottenham,away,1,2,0,26
+19,Everton,Manchester City,home,1,3,0,26
+20,Everton,Wolves,away,0,3,0,26
+21,Everton,Aston Villa,home,0,0,1,27
+22,Everton,Fulham,away,0,0,1,28
+23,Everton,Tottenham,home,2,2,1,29
+24,Everton,Manchester City,away,0,2,0,29
+25,Everton,Crystal Palace,home,1,1,1,30
+26,Everton,Brighton,away,1,1,1,31
+27,Everton,West Ham,home,1,3,0,31
+28,Everton,Manchester Utd,away,0,2,0,31
+29,Everton,Liverpool,home,2,0,3,34
+30,Everton,Bournemouth,away,1,2,0,34
+31,Everton,Newcastle Utd,away,1,1,1,35
+32,Everton,Burnley,home,1,0,3,38
+33,Everton,Chelsea,away,0,6,0,38
+34,Everton,Nott'ham Forest,home,2,0,3,41
+35,Everton,Brentford,home,1,0,3,44
+36,Everton,Luton Town,away,1,1,1,45
+37,Everton,Sheffield Utd,home,1,0,3,48
+38,Everton,Arsenal,away,1,2,0,48
+1,Fulham,Everton,away,1,0,3,3
+2,Fulham,Brentford,home,0,3,0,3
+3,Fulham,Arsenal,away,2,2,1,4
+4,Fulham,Manchester City,away,1,5,0,4
+5,Fulham,Luton Town,home,1,0,3,7
+6,Fulham,Crystal Palace,away,0,0,1,8
+7,Fulham,Chelsea,home,0,2,0,8
+8,Fulham,Sheffield Utd,home,3,1,3,11
+9,Fulham,Tottenham,away,0,2,0,11
+10,Fulham,Brighton,away,1,1,1,12
+11,Fulham,Manchester Utd,home,0,1,0,12
+12,Fulham,Aston Villa,away,1,3,0,12
+13,Fulham,Wolves,home,3,2,3,15
+14,Fulham,Liverpool,away,3,4,0,15
+15,Fulham,Nott'ham Forest,home,5,0,3,18
+16,Fulham,West Ham,home,5,0,3,21
+17,Fulham,Newcastle Utd,away,0,3,0,21
+18,Fulham,Burnley,home,0,2,0,21
+19,Fulham,Bournemouth,away,0,3,0,21
+20,Fulham,Arsenal,home,2,1,3,24
+21,Fulham,Chelsea,away,0,1,0,24
+22,Fulham,Everton,home,0,0,1,25
+23,Fulham,Burnley,away,2,2,1,26
+24,Fulham,Bournemouth,home,3,1,3,29
+25,Fulham,Aston Villa,home,1,2,0,29
+26,Fulham,Manchester Utd,away,2,1,3,32
+27,Fulham,Brighton,home,3,0,3,35
+28,Fulham,Wolves,away,1,2,0,35
+29,Fulham,Tottenham,home,3,0,3,38
+30,Fulham,Sheffield Utd,away,3,3,1,39
+31,Fulham,Nott'ham Forest,away,1,3,0,39
+32,Fulham,Newcastle Utd,home,0,1,0,39
+33,Fulham,West Ham,away,2,0,3,42
+34,Fulham,Liverpool,home,1,3,0,42
+35,Fulham,Crystal Palace,home,1,1,1,43
+36,Fulham,Brentford,away,0,0,1,44
+37,Fulham,Manchester City,home,0,4,0,44
+38,Fulham,Luton Town,away,4,2,3,47
+1,Liverpool,Chelsea,away,1,1,1,1
+2,Liverpool,Bournemouth,home,3,1,3,4
+3,Liverpool,Newcastle Utd,away,2,1,3,7
+4,Liverpool,Aston Villa,home,3,0,3,10
+5,Liverpool,Wolves,away,3,1,3,13
+6,Liverpool,West Ham,home,3,1,3,16
+7,Liverpool,Tottenham,away,1,2,0,16
+8,Liverpool,Brighton,away,2,2,1,17
+9,Liverpool,Everton,home,2,0,3,20
+10,Liverpool,Nott'ham Forest,home,3,0,3,23
+11,Liverpool,Luton Town,away,1,1,1,24
+12,Liverpool,Brentford,home,3,0,3,27
+13,Liverpool,Manchester City,away,1,1,1,28
+14,Liverpool,Fulham,home,4,3,3,31
+15,Liverpool,Sheffield Utd,away,2,0,3,34
+16,Liverpool,Crystal Palace,away,2,1,3,37
+17,Liverpool,Manchester Utd,home,0,0,1,38
+18,Liverpool,Arsenal,home,1,1,1,39
+19,Liverpool,Burnley,away,2,0,3,42
+20,Liverpool,Newcastle Utd,home,4,2,3,45
+21,Liverpool,Bournemouth,away,4,0,3,48
+22,Liverpool,Chelsea,home,4,1,3,51
+23,Liverpool,Arsenal,away,1,3,0,51
+24,Liverpool,Burnley,home,3,1,3,54
+25,Liverpool,Brentford,away,4,1,3,57
+26,Liverpool,Luton Town,home,4,1,3,60
+27,Liverpool,Nott'ham Forest,away,1,0,3,63
+28,Liverpool,Manchester City,home,1,1,1,64
+29,Liverpool,Everton,away,0,2,0,64
+30,Liverpool,Brighton,home,2,1,3,67
+31,Liverpool,Sheffield Utd,home,3,1,3,70
+32,Liverpool,Manchester Utd,away,2,2,1,71
+33,Liverpool,Crystal Palace,home,0,1,0,71
+34,Liverpool,Fulham,away,3,1,3,74
+35,Liverpool,West Ham,away,2,2,1,75
+36,Liverpool,Tottenham,home,4,2,3,78
+37,Liverpool,Aston Villa,away,3,3,1,79
+38,Liverpool,Wolves,home,2,0,3,82
+1,Luton Town,Brighton,away,1,4,0,0
+2,Luton Town,Burnley,home,1,2,0,0
+3,Luton Town,Chelsea,away,0,3,0,0
+4,Luton Town,West Ham,home,1,2,0,0
+5,Luton Town,Fulham,away,0,1,0,0
+6,Luton Town,Wolves,home,1,1,1,1
+7,Luton Town,Everton,away,2,1,3,4
+8,Luton Town,Tottenham,home,0,1,0,4
+9,Luton Town,Nott'ham Forest,away,2,2,1,5
+10,Luton Town,Aston Villa,away,1,3,0,5
+11,Luton Town,Liverpool,home,1,1,1,6
+12,Luton Town,Manchester Utd,away,0,1,0,6
+13,Luton Town,Crystal Palace,home,2,1,3,9
+14,Luton Town,Brentford,away,1,3,0,9
+15,Luton Town,Arsenal,home,3,4,0,9
+16,Luton Town,Manchester City,home,1,2,0,9
+17,Luton Town,Bournemouth,away,3,4,0,9
+18,Luton Town,Newcastle Utd,home,1,0,3,12
+19,Luton Town,Sheffield Utd,away,3,2,3,15
+20,Luton Town,Chelsea,home,2,3,0,15
+21,Luton Town,Burnley,away,1,1,1,16
+22,Luton Town,Brighton,home,4,0,3,19
+23,Luton Town,Newcastle Utd,away,4,4,1,20
+24,Luton Town,Sheffield Utd,home,1,3,0,20
+25,Luton Town,Manchester Utd,home,1,2,0,20
+26,Luton Town,Liverpool,away,1,4,0,20
+27,Luton Town,Aston Villa,home,2,3,0,20
+28,Luton Town,Crystal Palace,away,1,1,1,21
+29,Luton Town,Nott'ham Forest,home,1,1,1,22
+30,Luton Town,Tottenham,away,1,2,0,22
+31,Luton Town,Arsenal,away,0,2,0,22
+32,Luton Town,Bournemouth,home,2,1,3,25
+33,Luton Town,Manchester City,away,1,5,0,25
+34,Luton Town,Brentford,home,1,5,0,25
+35,Luton Town,Wolves,away,1,2,0,25
+36,Luton Town,Everton,home,1,1,1,26
+37,Luton Town,West Ham,away,1,3,0,26
+38,Luton Town,Fulham,home,2,4,0,26
+1,Manchester City,Burnley,away,3,0,3,3
+2,Manchester City,Newcastle Utd,home,1,0,3,6
+3,Manchester City,Sheffield Utd,away,2,1,3,9
+4,Manchester City,Fulham,home,5,1,3,12
+5,Manchester City,West Ham,away,3,1,3,15
+6,Manchester City,Nott'ham Forest,home,2,0,3,18
+7,Manchester City,Wolves,away,1,2,0,18
+8,Manchester City,Arsenal,away,0,1,0,18
+9,Manchester City,Brighton,home,2,1,3,21
+10,Manchester City,Manchester Utd,away,3,0,3,24
+11,Manchester City,Bournemouth,home,6,1,3,27
+12,Manchester City,Chelsea,away,4,4,1,28
+13,Manchester City,Liverpool,home,1,1,1,29
+14,Manchester City,Tottenham,home,3,3,1,30
+15,Manchester City,Aston Villa,away,0,1,0,30
+16,Manchester City,Luton Town,away,2,1,3,33
+17,Manchester City,Crystal Palace,home,2,2,1,34
+18,Manchester City,Brentford,home,1,0,3,37
+19,Manchester City,Everton,away,3,1,3,40
+20,Manchester City,Sheffield Utd,home,2,0,3,43
+21,Manchester City,Newcastle Utd,away,3,2,3,46
+22,Manchester City,Burnley,home,3,1,3,49
+23,Manchester City,Brentford,away,3,1,3,52
+24,Manchester City,Everton,home,2,0,3,55
+25,Manchester City,Chelsea,home,1,1,1,56
+26,Manchester City,Bournemouth,away,1,0,3,59
+27,Manchester City,Manchester Utd,home,3,1,3,62
+28,Manchester City,Liverpool,away,1,1,1,63
+29,Manchester City,Brighton,away,4,0,3,66
+30,Manchester City,Arsenal,home,0,0,1,67
+31,Manchester City,Aston Villa,home,4,1,3,70
+32,Manchester City,Crystal Palace,away,4,2,3,73
+33,Manchester City,Luton Town,home,5,1,3,76
+34,Manchester City,Tottenham,away,2,0,3,79
+35,Manchester City,Nott'ham Forest,away,2,0,3,82
+36,Manchester City,Wolves,home,5,1,3,85
+37,Manchester City,Fulham,away,4,0,3,88
+38,Manchester City,West Ham,home,3,1,3,91
+1,Manchester Utd,Wolves,home,1,0,3,3
+2,Manchester Utd,Tottenham,away,0,2,0,3
+3,Manchester Utd,Nott'ham Forest,home,3,2,3,6
+4,Manchester Utd,Arsenal,away,1,3,0,6
+5,Manchester Utd,Brighton,home,1,3,0,6
+6,Manchester Utd,Burnley,away,1,0,3,9
+7,Manchester Utd,Crystal Palace,home,0,1,0,9
+8,Manchester Utd,Brentford,home,2,1,3,12
+9,Manchester Utd,Sheffield Utd,away,2,1,3,15
+10,Manchester Utd,Manchester City,home,0,3,0,15
+11,Manchester Utd,Fulham,away,1,0,3,18
+12,Manchester Utd,Luton Town,home,1,0,3,21
+13,Manchester Utd,Everton,away,3,0,3,24
+14,Manchester Utd,Newcastle Utd,away,0,1,0,24
+15,Manchester Utd,Chelsea,home,2,1,3,27
+16,Manchester Utd,Bournemouth,home,0,3,0,27
+17,Manchester Utd,Liverpool,away,0,0,1,28
+18,Manchester Utd,West Ham,away,0,2,0,28
+19,Manchester Utd,Aston Villa,home,3,2,3,31
+20,Manchester Utd,Nott'ham Forest,away,1,2,0,31
+21,Manchester Utd,Tottenham,home,2,2,1,32
+22,Manchester Utd,Wolves,away,4,3,3,35
+23,Manchester Utd,West Ham,home,3,0,3,38
+24,Manchester Utd,Aston Villa,away,2,1,3,41
+25,Manchester Utd,Luton Town,away,2,1,3,44
+26,Manchester Utd,Fulham,home,1,2,0,44
+27,Manchester Utd,Manchester City,away,1,3,0,44
+28,Manchester Utd,Everton,home,2,0,3,47
+29,Manchester Utd,Sheffield Utd,home,4,2,3,50
+30,Manchester Utd,Brentford,away,1,1,1,51
+31,Manchester Utd,Chelsea,away,3,4,0,51
+32,Manchester Utd,Liverpool,home,2,2,1,52
+33,Manchester Utd,Bournemouth,away,2,2,1,53
+34,Manchester Utd,Newcastle Utd,home,3,2,3,56
+35,Manchester Utd,Burnley,home,1,1,1,57
+36,Manchester Utd,Crystal Palace,away,0,4,0,57
+37,Manchester Utd,Arsenal,home,0,1,0,57
+38,Manchester Utd,Brighton,away,2,0,3,60
+1,Newcastle Utd,Aston Villa,home,5,1,3,3
+2,Newcastle Utd,Manchester City,away,0,1,0,3
+3,Newcastle Utd,Liverpool,home,1,2,0,3
+4,Newcastle Utd,Brighton,away,1,3,0,3
+5,Newcastle Utd,Brentford,home,1,0,3,6
+6,Newcastle Utd,Sheffield Utd,away,8,0,3,9
+7,Newcastle Utd,Burnley,home,2,0,3,12
+8,Newcastle Utd,West Ham,away,2,2,1,13
+9,Newcastle Utd,Crystal Palace,home,4,0,3,16
+10,Newcastle Utd,Wolves,away,2,2,1,17
+11,Newcastle Utd,Arsenal,home,1,0,3,20
+12,Newcastle Utd,Bournemouth,away,0,2,0,20
+13,Newcastle Utd,Chelsea,home,4,1,3,23
+14,Newcastle Utd,Manchester Utd,home,1,0,3,26
+15,Newcastle Utd,Everton,away,0,3,0,26
+16,Newcastle Utd,Tottenham,away,1,4,0,26
+17,Newcastle Utd,Fulham,home,3,0,3,29
+18,Newcastle Utd,Luton Town,away,0,1,0,29
+19,Newcastle Utd,Nott'ham Forest,home,1,3,0,29
+20,Newcastle Utd,Liverpool,away,2,4,0,29
+21,Newcastle Utd,Manchester City,home,2,3,0,29
+22,Newcastle Utd,Aston Villa,away,3,1,3,32
+23,Newcastle Utd,Luton Town,home,4,4,1,33
+24,Newcastle Utd,Nott'ham Forest,away,3,2,3,36
+25,Newcastle Utd,Bournemouth,home,2,2,1,37
+26,Newcastle Utd,Arsenal,away,1,4,0,37
+27,Newcastle Utd,Wolves,home,3,0,3,40
+28,Newcastle Utd,Chelsea,away,2,3,0,40
+29,Newcastle Utd,Crystal Palace,away,0,2,0,40
+30,Newcastle Utd,West Ham,home,4,3,3,43
+31,Newcastle Utd,Everton,home,1,1,1,44
+32,Newcastle Utd,Fulham,away,1,0,3,47
+33,Newcastle Utd,Tottenham,home,4,0,3,50
+34,Newcastle Utd,Manchester Utd,away,2,3,0,50
+35,Newcastle Utd,Sheffield Utd,home,5,1,3,53
+36,Newcastle Utd,Burnley,away,4,1,3,56
+37,Newcastle Utd,Brighton,home,1,1,1,57
+38,Newcastle Utd,Brentford,away,4,2,3,60
+1,Nott'ham Forest,Arsenal,away,1,2,0,0
+2,Nott'ham Forest,Sheffield Utd,home,2,1,3,3
+3,Nott'ham Forest,Manchester Utd,away,2,3,0,3
+4,Nott'ham Forest,Chelsea,away,1,0,3,6
+5,Nott'ham Forest,Burnley,home,1,1,1,7
+6,Nott'ham Forest,Manchester City,away,0,2,0,7
+7,Nott'ham Forest,Brentford,home,1,1,1,8
+8,Nott'ham Forest,Crystal Palace,away,0,0,1,9
+9,Nott'ham Forest,Luton Town,home,2,2,1,10
+10,Nott'ham Forest,Liverpool,away,0,3,0,10
+11,Nott'ham Forest,Aston Villa,home,2,0,3,13
+12,Nott'ham Forest,West Ham,away,2,3,0,13
+13,Nott'ham Forest,Brighton,home,2,3,0,13
+14,Nott'ham Forest,Everton,home,0,1,0,13
+15,Nott'ham Forest,Fulham,away,0,5,0,13
+16,Nott'ham Forest,Wolves,away,1,1,1,14
+17,Nott'ham Forest,Tottenham,home,0,2,0,14
+18,Nott'ham Forest,Bournemouth,home,2,3,0,14
+19,Nott'ham Forest,Newcastle Utd,away,3,1,3,17
+20,Nott'ham Forest,Manchester Utd,home,2,1,3,20
+21,Nott'ham Forest,Brentford,away,2,3,0,20
+22,Nott'ham Forest,Arsenal,home,1,2,0,20
+23,Nott'ham Forest,Bournemouth,away,1,1,1,21
+24,Nott'ham Forest,Newcastle Utd,home,2,3,0,21
+25,Nott'ham Forest,West Ham,home,2,0,3,24
+26,Nott'ham Forest,Aston Villa,away,2,4,0,24
+27,Nott'ham Forest,Liverpool,home,0,1,0,24
+28,Nott'ham Forest,Brighton,away,0,1,0,24
+29,Nott'ham Forest,Luton Town,away,1,1,1,25
+30,Nott'ham Forest,Crystal Palace,home,1,1,1,26
+31,Nott'ham Forest,Fulham,home,3,1,3,29
+32,Nott'ham Forest,Tottenham,away,1,3,0,29
+33,Nott'ham Forest,Wolves,home,2,2,1,30
+34,Nott'ham Forest,Everton,away,0,2,0,30
+35,Nott'ham Forest,Manchester City,home,0,2,0,30
+36,Nott'ham Forest,Sheffield Utd,away,3,1,3,33
+37,Nott'ham Forest,Chelsea,home,2,3,0,33
+38,Nott'ham Forest,Burnley,away,2,1,3,36
+1,Sheffield Utd,Crystal Palace,home,0,1,0,0
+2,Sheffield Utd,Nott'ham Forest,away,1,2,0,0
+3,Sheffield Utd,Manchester City,home,1,2,0,0
+4,Sheffield Utd,Everton,home,2,2,1,1
+5,Sheffield Utd,Tottenham,away,1,2,0,1
+6,Sheffield Utd,Newcastle Utd,home,0,8,0,1
+7,Sheffield Utd,West Ham,away,0,2,0,1
+8,Sheffield Utd,Fulham,away,1,3,0,1
+9,Sheffield Utd,Manchester Utd,home,1,2,0,1
+10,Sheffield Utd,Arsenal,away,0,5,0,1
+11,Sheffield Utd,Wolves,home,2,1,3,4
+12,Sheffield Utd,Brighton,away,1,1,1,5
+13,Sheffield Utd,Bournemouth,home,1,3,0,5
+14,Sheffield Utd,Burnley,away,0,5,0,5
+15,Sheffield Utd,Liverpool,home,0,2,0,5
+16,Sheffield Utd,Brentford,home,1,0,3,8
+17,Sheffield Utd,Chelsea,away,0,2,0,8
+18,Sheffield Utd,Aston Villa,away,1,1,1,9
+19,Sheffield Utd,Luton Town,home,2,3,0,9
+20,Sheffield Utd,Manchester City,away,0,2,0,9
+21,Sheffield Utd,West Ham,home,2,2,1,10
+22,Sheffield Utd,Crystal Palace,away,2,3,0,10
+23,Sheffield Utd,Aston Villa,home,0,5,0,10
+24,Sheffield Utd,Luton Town,away,3,1,3,13
+25,Sheffield Utd,Brighton,home,0,5,0,13
+26,Sheffield Utd,Wolves,away,0,1,0,13
+27,Sheffield Utd,Arsenal,home,0,6,0,13
+28,Sheffield Utd,Bournemouth,away,2,2,1,14
+29,Sheffield Utd,Manchester Utd,away,2,4,0,14
+30,Sheffield Utd,Fulham,home,3,3,1,15
+31,Sheffield Utd,Liverpool,away,1,3,0,15
+32,Sheffield Utd,Chelsea,home,2,2,1,16
+33,Sheffield Utd,Brentford,away,0,2,0,16
+34,Sheffield Utd,Burnley,home,1,4,0,16
+35,Sheffield Utd,Newcastle Utd,away,1,5,0,16
+36,Sheffield Utd,Nott'ham Forest,home,1,3,0,16
+37,Sheffield Utd,Everton,away,0,1,0,16
+38,Sheffield Utd,Tottenham,home,0,3,0,16
+1,Tottenham,Brentford,away,2,2,1,1
+2,Tottenham,Manchester Utd,home,2,0,3,4
+3,Tottenham,Bournemouth,away,2,0,3,7
+4,Tottenham,Burnley,away,5,2,3,10
+5,Tottenham,Sheffield Utd,home,2,1,3,13
+6,Tottenham,Arsenal,away,2,2,1,14
+7,Tottenham,Liverpool,home,2,1,3,17
+8,Tottenham,Luton Town,away,1,0,3,20
+9,Tottenham,Fulham,home,2,0,3,23
+10,Tottenham,Crystal Palace,away,2,1,3,26
+11,Tottenham,Chelsea,home,1,4,0,26
+12,Tottenham,Wolves,away,1,2,0,26
+13,Tottenham,Aston Villa,home,1,2,0,26
+14,Tottenham,Manchester City,away,3,3,1,27
+15,Tottenham,West Ham,home,1,2,0,27
+16,Tottenham,Newcastle Utd,home,4,1,3,30
+17,Tottenham,Nott'ham Forest,away,2,0,3,33
+18,Tottenham,Everton,home,2,1,3,36
+19,Tottenham,Brighton,away,2,4,0,36
+20,Tottenham,Bournemouth,home,3,1,3,39
+21,Tottenham,Manchester Utd,away,2,2,1,40
+22,Tottenham,Brentford,home,3,2,3,43
+23,Tottenham,Everton,away,2,2,1,44
+24,Tottenham,Brighton,home,2,1,3,47
+25,Tottenham,Wolves,home,1,2,0,47
+26,Tottenham,Chelsea,away,0,2,0,47
+27,Tottenham,Crystal Palace,home,3,1,3,50
+28,Tottenham,Aston Villa,away,4,0,3,53
+29,Tottenham,Fulham,away,0,3,0,53
+30,Tottenham,Luton Town,home,2,1,3,56
+31,Tottenham,West Ham,away,1,1,1,57
+32,Tottenham,Nott'ham Forest,home,3,1,3,60
+33,Tottenham,Newcastle Utd,away,0,4,0,60
+34,Tottenham,Manchester City,home,0,2,0,60
+35,Tottenham,Arsenal,home,2,3,0,60
+36,Tottenham,Liverpool,away,2,4,0,60
+37,Tottenham,Burnley,home,2,1,3,63
+38,Tottenham,Sheffield Utd,away,3,0,3,66
+1,West Ham,Bournemouth,away,1,1,1,1
+2,West Ham,Chelsea,home,3,1,3,4
+3,West Ham,Brighton,away,3,1,3,7
+4,West Ham,Luton Town,away,2,1,3,10
+5,West Ham,Manchester City,home,1,3,0,10
+6,West Ham,Liverpool,away,1,3,0,10
+7,West Ham,Sheffield Utd,home,2,0,3,13
+8,West Ham,Newcastle Utd,home,2,2,1,14
+9,West Ham,Aston Villa,away,1,4,0,14
+10,West Ham,Everton,home,0,1,0,14
+11,West Ham,Brentford,away,2,3,0,14
+12,West Ham,Nott'ham Forest,home,3,2,3,17
+13,West Ham,Burnley,away,2,1,3,20
+14,West Ham,Crystal Palace,home,1,1,1,21
+15,West Ham,Tottenham,away,2,1,3,24
+16,West Ham,Fulham,away,0,5,0,24
+17,West Ham,Wolves,home,3,0,3,27
+18,West Ham,Manchester Utd,home,2,0,3,30
+19,West Ham,Arsenal,away,2,0,3,33
+20,West Ham,Brighton,home,0,0,1,34
+21,West Ham,Sheffield Utd,away,2,2,1,35
+22,West Ham,Bournemouth,home,1,1,1,36
+23,West Ham,Manchester Utd,away,0,3,0,36
+24,West Ham,Arsenal,home,0,6,0,36
+25,West Ham,Nott'ham Forest,away,0,2,0,36
+26,West Ham,Brentford,home,4,2,3,39
+27,West Ham,Everton,away,3,1,3,42
+28,West Ham,Burnley,home,2,2,1,43
+29,West Ham,Aston Villa,home,1,1,1,44
+30,West Ham,Newcastle Utd,away,3,4,0,44
+31,West Ham,Tottenham,home,1,1,1,45
+32,West Ham,Wolves,away,2,1,3,48
+33,West Ham,Fulham,home,0,2,0,48
+34,West Ham,Crystal Palace,away,2,5,0,48
+35,West Ham,Liverpool,home,2,2,1,49
+36,West Ham,Chelsea,away,0,5,0,49
+37,West Ham,Luton Town,home,3,1,3,52
+38,West Ham,Manchester City,away,1,3,0,52
+1,Wolves,Manchester Utd,away,0,1,0,0
+2,Wolves,Brighton,home,1,4,0,0
+3,Wolves,Everton,away,1,0,3,3
+4,Wolves,Crystal Palace,away,2,3,0,3
+5,Wolves,Liverpool,home,1,3,0,3
+6,Wolves,Luton Town,away,1,1,1,4
+7,Wolves,Manchester City,home,2,1,3,7
+8,Wolves,Aston Villa,home,1,1,1,8
+9,Wolves,Bournemouth,away,2,1,3,11
+10,Wolves,Newcastle Utd,home,2,2,1,12
+11,Wolves,Sheffield Utd,away,1,2,0,12
+12,Wolves,Tottenham,home,2,1,3,15
+13,Wolves,Fulham,away,2,3,0,15
+14,Wolves,Arsenal,away,1,2,0,15
+15,Wolves,Burnley,home,1,0,3,18
+16,Wolves,Nott'ham Forest,home,1,1,1,19
+17,Wolves,West Ham,away,0,3,0,19
+18,Wolves,Chelsea,home,2,1,3,22
+19,Wolves,Brentford,away,4,1,3,25
+20,Wolves,Everton,home,3,0,3,28
+21,Wolves,Brighton,away,0,0,1,29
+22,Wolves,Manchester Utd,home,3,4,0,29
+23,Wolves,Chelsea,away,4,2,3,32
+24,Wolves,Brentford,home,0,2,0,32
+25,Wolves,Tottenham,away,2,1,3,35
+26,Wolves,Sheffield Utd,home,1,0,3,38
+27,Wolves,Newcastle Utd,away,0,3,0,38
+28,Wolves,Fulham,home,2,1,3,41
+29,Wolves,Bournemouth,home,0,1,0,41
+30,Wolves,Aston Villa,away,0,2,0,41
+31,Wolves,Burnley,away,1,1,1,42
+32,Wolves,West Ham,home,1,2,0,42
+33,Wolves,Nott'ham Forest,away,2,2,1,43
+34,Wolves,Arsenal,home,0,2,0,43
+35,Wolves,Luton Town,home,2,1,3,46
+36,Wolves,Manchester City,away,1,5,0,46
+37,Wolves,Crystal Palace,home,1,3,0,46
+38,Wolves,Liverpool,away,0,2,0,46
