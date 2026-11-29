@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 6 · The Fair Comparison · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+  .flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;gap:6px;align-items:center;margin:12px 0}
+  .flow .step{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem;min-width:0}
+  .flow .arrow{text-align:center;color:var(--teal);font-weight:700;font-size:1.3rem}
+  .piles{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}.piles .p{border-radius:8px;padding:2px 6px;font-size:.78rem;font-weight:700}
+  .p.a{background:#E6F7FB}.p.b{background:#FFF3CC}.p.c{background:#E3F8EC}
+  table.data.mini{margin-top:6px;font-size:.8rem}table.data.mini td{padding:3px 6px}
+  @media(max-width:700px){.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 6 · Project</div>
+  <h1>How do groups compare?</h1>
+  <p>Project: <b>The Fair Comparison</b> — a performance analysis for a real client.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>Split → calculate → combine</h2>
+  <div class="flow">
+    <div class="step"><b>Split</b><br>put the rows in piles by a <i>“what kind?”</i> column
+      <div class="piles"><span class="p a">Liverpool</span><span class="p b">Arsenal</span><span class="p c">Man City</span></div></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>Calculate</b><br>one number per pile (mean goals)
+      <div class="piles"><span class="p a">mean</span><span class="p b">mean</span><span class="p c">mean</span></div></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>Combine</b><br>a small table: <b>one row per group</b>
+      <table class="data mini"><tr><td>Liverpool</td><td>…</td></tr><tr><td>Arsenal</td><td>…</td></tr><tr><td>Man City</td><td>…</td></tr></table></div>
+  </div>
+  <p>You did this by hand in Google Sheets: sort by club, then <code>=AVERAGE()</code> for each pile. pandas does all the piles in one line:</p>
+<pre class="code">players.groupby("club")["goals"].mean()
+<span class="c">#              ↑ the piles        ↑ the numbers   ↑ the calculation</span></pre>
+  <div class="labels row3">
+    <div><code>groupby("club")</code> — group by a <b>categorical</b> column</div>
+    <div><code>["goals"]</code> — look at a <b>quantitative</b> column</div>
+    <div><code>.mean()</code> — or <code>.median()</code>, <code>.count()</code>, <code>.max()</code></div>
+  </div>
+<pre class="code"><span class="c"># best group first</span>
+players.groupby("club")["goals"].mean().sort_values(ascending=False)
+<span class="c"># how many rows in each group</span>
+players["club"].value_counts()</pre>
+</section>
+
+<section>
+  <h2><span class="num">2</span>A fair comparison</h2>
+  <div class="two">
+    <div class="card"><h3>Per unit, not total</h3><p>A club with more players in the table will have more goals in total. <b>Goals per match</b>, <b>battery per $100</b>, <b>sunshine per day</b> compare fairly.</p></div>
+    <div class="card"><h3>Mean or median per group?</h3><p>If one star player pulls a group's mean up, the <b>median</b> is the fairer “typical” for that group (Session 5).</p></div>
+  </div>
+  <div class="rule">Always look at the <span>group sizes</span>. A “best” group with 1 or 2 rows can be best by luck.</div>
+  <p>Real example: in the Premier League 2024-25, Manchester City's forwards scored the most goals on average — but our table has only <b>one</b> City forward (Haaland). That's one player, not a club.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Catch the AI</h2>
+  <p>AI tools write confident answers that can be wrong. A data person treats an AI answer like a colleague's draft: <b>check it against the data</b>.</p>
+  <ol class="steps">
+    <li>Does every <b>column</b> it mentions exist? (<code>df.columns</code>)</li>
+    <li>Does it compare <b>fairly</b> — per unit, not totals?</li>
+    <li>Does it say how <b>big</b> each group is?</li>
+    <li>Would the <b>median</b> tell a different story?</li>
+    <li>Can you point to the <b>line in your notebook</b> that proves or disproves each claim?</li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Answering the client</h2>
+  <p>2–4 sentences, no code words: the answer, the number, the group sizes, and one limitation.</p>
+  <div class="write">“The best group is ___, with ___ (based on ___ rows). The next is ___. One limitation is ___.”</div>
+</section>
+
+<section>
+  <h2><span class="num">5</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common errors">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td><code>&lt;DataFrameGroupBy object …&gt;</code></td><td>You split but didn't calculate</td><td>Add <code>.mean()</code> (or another calculation)</td></tr>
+    <tr><td>A strange result / error</td><td>Columns swapped: <code>groupby("goals")["club"]</code></td><td>Piles = “what kind?”; numbers = “how much?”</td></tr>
+    <tr><td>A tiny group on top</td><td>Group size ignored</td><td><code>value_counts()</code> next to every answer</td></tr>
+    <tr><td>One huge value decides the winner</td><td>Mean with an outlier inside a group</td><td>Compare with <code>.median()</code></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Check yourself</h2>
+  <details><summary>A table has 5 brands. How many rows does <code>df.groupby("brand")["price"].mean()</code> give?</summary><p class="ans">5 — one row per brand, each with that brand's mean price.</p></details>
+  <details><summary>What's wrong with <code>df.groupby("genre")</code> on its own?</summary><p class="ans">It only splits. You still need a column and a calculation: <code>df.groupby("genre")["rating"].mean()</code>.</p></details>
+  <details><summary>Genre A: mean 8.1 from 2 films. Genre B: mean 7.9 from 60 films. Which would you recommend, and how would you say it?</summary><p class="ans">B is the safer answer: 60 films is strong evidence. Say: “A scores a little higher, but from only 2 films; B is almost as high from 60 films.”</p></details>
+  <details><summary>Explain to a friend why “total goals” is an unfair way to compare clubs.</summary><p class="ans">Clubs have different numbers of players and matches in the table. More players → more total goals, even if each player scores less. Per match is fair.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">7</span>Homework <span class="pill">about 10 min</span></h2>
+  <p>Open today's notebook (in your Google Drive) and scroll to <b>🏠 HOMEWORK</b>.</p>
+  <h3>Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>What do <i>split</i>, <i>calculate</i> and <i>combine</i> mean in <code>groupby</code>?</li>
+    <li>Why should a conclusion mention group sizes?</li>
+    <li><i>(Session 4)</i> Fill the blank: <code>df[(df["a"] &gt; 5) ___ (df["b"] &lt; 3)]</code> for “both”.</li>
+  </ol>
+  <h3>Polish <span class="pill">5–10 min</span></h3>
+  <p>Finish your answer to the client: the <b>number</b>, the <b>group sizes</b> and <b>one limitation</b>. Then <b>Restart session and run all</b> — this is portfolio piece #2.</p>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>group / group by</dt><dd>put rows in piles by a column</dd>
+    <dt>split · combine</dt><dd>make the piles · join the results into one table</dd>
+    <dt>each / per</dt><dd>for every one (per match, per $100)</dd>
+    <dt>fair</dt><dd>compares like with like</dd>
+    <dt>size / count</dt><dd>how many rows in a group</dd>
+    <dt>compare</dt><dd>look at groups side by side</dd>
+    <dt>claim</dt><dd>something someone says is true — check it!</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> “The best group is…, with … rows.” · “The AI said … but my notebook shows…”</p>
+</section>
+
+<section>
+  <h2>Next — Module 3: Clean &amp; Show</h2>
+  <p>A table shows <i>Cairo</i>, <i>cairo</i> and <i>Cairo </i> as three different cities — and a temperature of 412 °C. The code is right; the <b>data</b> is wrong. Next time you're the <b>Data Doctor</b>.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 6</footer>
+</body>
+</html>

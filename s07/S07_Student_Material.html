@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 7 · Can I trust this data? · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+  .routine{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 14px}
+  .routine .r{background:var(--light);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700;font-size:.9rem}
+  .routine .ar{color:var(--teal);font-weight:700}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+  .chips span{font-family:'Roboto Mono',monospace;background:#FFF3CC;border-radius:8px;padding:4px 10px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 7 · Module 3: Clean &amp; Show</div>
+  <h1>Can I trust this data?</h1>
+  <p>The code can be right and the answer still wrong — when the <b>data</b> is wrong. Today you're the <b>Data Doctor</b>.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>The Data Doctor's routine</h2>
+  <div class="routine">
+    <span class="r">🩺 Check-up</span><span class="ar">→</span><span class="r">🔎 Diagnosis</span><span class="ar">→</span><span class="r">💊 Treatment</span><span class="ar">→</span>
+    <span class="r">💾 Save it</span><span class="ar">→</span><span class="r">🩺 Check again</span><span class="ar">→</span><span class="r">📒 Write it down</span>
+  </div>
+  <p>Same routine for every problem. Five problems you'll treat today:</p>
+  <table class="data" aria-label="Five data problems">
+    <tr><th>Problem</th><th>Check-up</th><th>Treatment</th></tr>
+    <tr><td>Empty cells (<code>NaN</code>)</td><td><code>df.isna().sum()</code></td><td><code>dropna(subset=[…])</code> or <code>fillna(…)</code></td></tr>
+    <tr><td>Repeated rows</td><td><code>df.duplicated().sum()</code></td><td><code>drop_duplicates()</code></td></tr>
+    <tr><td>Same value written different ways</td><td><code>df["col"].value_counts()</code></td><td><code>.str.strip().str.title()</code></td></tr>
+    <tr><td>A number stored as text</td><td><code>df.dtypes</code></td><td><code>.str.replace(…)</code> then <code>.astype(…)</code></td></tr>
+    <tr><td>An impossible value</td><td><code>sort_values</code> / <code>describe()</code></td><td><code>df.loc[condition, "col"] = …</code></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Empty cells: drop or fill?</h2>
+  <p><code>NaN</code> means an empty cell — you met it in Session 2's typo bug. First count them:</p>
+<pre class="code">phones.isna().sum()          <span class="c"># empty cells in each column → ram_gb: 3</span></pre>
+  <div>
+    <div class="card"><h3>Drop the rows</h3>
+<pre class="code">phones = phones.dropna(subset=["ram_gb"])</pre>
+      <p>Simple — but you lose those rows. <code>subset=</code> says which column to look at; without it, <i>any</i> empty cell drops the row.</p></div>
+    <div class="card"><h3>Fill the cells</h3>
+<pre class="code">middle = phones["ram_gb"].median()
+phones["ram_gb"] = phones["ram_gb"].fillna(middle)</pre>
+      <p>Keeps every row — but the filled value is a <b>guess</b>, not the truth. Say so in your log.</p></div>
+  </div>
+  <div class="rule">Never fill with <span>0</span> unless 0 is really true. A missing temperature filled with 0 says <i>"it was 0 °C"</i> — a lie that pulls the mean down.</div>
+  <div class="rule">A treatment that isn't <span>saved</span> didn't happen. Put the result on the left of the <code>=</code>.</div>
+  <p class="muted">Why does an age column show <code>27.0</code> instead of <code>27</code>? A number column with an empty cell is stored as decimals. That's pandas, not a mistake.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Repeated rows and messy text</h2>
+<pre class="code">phones.duplicated().sum()          <span class="c"># 1 repeated row</span>
+phones = phones.drop_duplicates()</pre>
+  <p>To a computer these are <b>four different values</b>:</p>
+  <div class="chips"><span>"Samsung"</span><span>"samsung"</span><span>"Samsung␣"</span><span>"SAMSUNG"</span></div>
+  <p>Your Python 1 string tools fix them, through <code>.str</code> (for every row at once):</p>
+<pre class="code">phones["brand"] = phones["brand"].str.strip().str.title()
+<span class="c">#                                 ↑ remove spaces ↑ First Letter Capital</span>
+phones["brand"].value_counts()     <span class="c"># check again: one Samsung</span></pre>
+  <div class="card"><h3>Why "check again" matters</h3>
+    <p>After <code>title()</code>, <b>OnePlus</b> became <b>Oneplus</b> — <code>title()</code> makes only the first letter of each word capital. The treatment made a new problem! The Data Doctor found it only because they checked again:</p>
+<pre class="code">phones["brand"] = phones["brand"].str.replace("Oneplus", "OnePlus")</pre>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Wrong types and impossible values</h2>
+  <p>One price typed as <code>"$1,213"</code> turns the whole column into <b>text</b> (<code>str</code> or <code>object</code> in <code>dtypes</code>). Text can't be averaged.</p>
+  <div class="rule">Fix the <span>text first</span>, then convert.</div>
+<pre class="code">phones["price_usd"] = phones["price_usd"].str.replace("$", "")
+phones["price_usd"] = phones["price_usd"].str.replace(",", "")
+phones["price_usd"] = phones["price_usd"].astype(int)       <span class="c"># now it's a number</span></pre>
+  <p>Convert too early and Python stops you — and the error tells you the bad value: <code>ValueError: invalid literal for int() with base 10: '$1,213'</code>.</p>
+  <p>A battery of <b>50 mAh</b> is impossible. We don't know the true value, so we make it <b>missing</b> and treat it like section 2:</p>
+<pre class="code">phones.loc[phones["battery_mah"] &lt; 1000, "battery_mah"] = None</pre>
+  <div class="labels row3">
+    <div><b>Rows first:</b> <code>phones["battery_mah"] &lt; 1000</code> — the Session 4 condition</div>
+    <div><b>Then the column:</b> <code>"battery_mah"</code></div>
+    <div><b>New value:</b> <code>None</code> = missing (or the right value, if you know it)</div>
+  </div>
+  <p class="muted"><b>Aware:</b> in code online or from AI you may see <code>df.iloc[0]</code> — it means "row number 0, by position".</p>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Dropping data can hide a whole group</h2>
+  <p>In our phones table, all three empty <code>ram_gb</code> cells belonged to <b>Huawei</b> phones. Drop them and look:</p>
+  <table class="data" aria-label="Huawei before and after dropping">
+    <tr><th>Brand</th><th>Phones before</th><th>After <code>dropna</code></th></tr>
+    <tr><td>Google</td><td>8</td><td>8</td></tr>
+    <tr><td>Honor</td><td>8</td><td>8</td></tr>
+    <tr><td>Huawei</td><td>3</td><td><b>0 — gone</b></td></tr>
+  </table>
+  <p>Any brand comparison would now act as if Huawei didn't exist. An AI that learns from a cleaned table learns the same gap. <b>Before you drop, check which groups shrink:</b> <code>value_counts()</code> before and after.</p>
+</section>
+
+<section>
+  <h2><span class="num">6</span>The Cleaning Log</h2>
+  <p>Professionals write down every change so others can check it. One line per problem:</p>
+  <table class="data" aria-label="Example cleaning log">
+    <tr><th>Problem</th><th>What I did</th><th>Why</th><th>Before → After</th></tr>
+    <tr><td>3 empty <code>ram_gb</code></td><td>filled with the median (8)</td><td>dropping removed every Huawei</td><td>mean 8.12 → 8.11</td></tr>
+    <tr><td>Samsung written 4 ways</td><td><code>strip().title()</code> + fixed OnePlus</td><td>one brand counted as four</td><td>13 → 10 brands</td></tr>
+    <tr><td>Battery of 50 mAh</td><td>made it missing, dropped the row</td><td>impossible; true value unknown</td><td>200 → 199 rows</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">7</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common errors">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td>The mean dropped a lot after cleaning</td><td><code>fillna(0)</code> by habit</td><td>"Was it really 0?" Fill with the median, or drop</td></tr>
+    <tr><td>Half the rows disappeared</td><td><code>dropna()</code> with no <code>subset</code></td><td><code>dropna(subset=["col"])</code>; compare <code>shape</code> before and after</td></tr>
+    <tr><td><code>ValueError: could not convert string to float: '35°C'</code></td><td>Converted before removing the text</td><td><code>.str.replace(…)</code> first, then <code>.astype(…)</code></td></tr>
+    <tr><td><code>AttributeError: Can only use .str accessor with string values</code></td><td><code>.str</code> on a number column</td><td>Check <code>dtypes</code> — is this column text?</td></tr>
+    <tr><td><code>KeyError</code> with <code>.loc</code></td><td>Column before condition</td><td>Rows first (the condition), then the column</td></tr>
+    <tr><td>A yellow <b>FutureWarning</b> after <code>.loc … = None</code></td><td>A note about future pandas versions</td><td>Not an error — check again; the value was set</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">8</span>Check yourself</h2>
+  <details><summary>Some films have no rating. Fill with 0 or with the median? Why?</summary><p class="ans">The median (or drop the rows). A rating of 0 is a false value: it makes those films look terrible and pulls the mean down.</p></details>
+  <details><summary>A column has <code>"Dubai"</code>, <code>"dubai "</code> and <code>"DUBAI"</code>. How many values after <code>.str.strip().str.title()</code>?</summary><p class="ans">One: <code>"Dubai"</code>. Then check again with <code>value_counts()</code>.</p></details>
+  <details><summary>A temperature column has one value <code>"35°C"</code>. What happens if you run <code>.astype(float)</code> straight away?</summary><p class="ans">A <code>ValueError</code> — the text <code>°C</code> can't become a number. Remove it with <code>.str.replace("°C", "")</code> first.</p></details>
+  <details><summary>Explain to a friend why dropping rows can be unfair.</summary><p class="ans">The empty cells may all belong to one group. Dropping them can shrink or remove that group, so any comparison — or any AI trained on the data — acts as if it isn't there.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">9</span>Homework <span class="pill">about 15 min</span></h2>
+  <p>Do it 2–4 days after the session. Open today's notebook (in your Google Drive) and scroll to <b>🏠 HOMEWORK</b>.</p>
+  <h3>Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>Why is filling missing temperatures with 0 a bad idea?</li>
+    <li>What does <code>.str.strip().str.title()</code> fix?</li>
+    <li><i>(Session 5)</i> An outlier: what question do you always ask first?</li>
+  </ol>
+  <h3>Transfer Task — Data Doctor <span class="pill">about 10 min</span></h3>
+  <p>A new messy file (the link is in your notebook) with three problems: empty cells, one number stored as text, and one column written different ways. Check-up → treatment → save → check again → show one number before and after → three lines in your Cleaning Log.</p>
+  <h3>Say it in words</h3>
+  <p>One sentence: <i>"My most important fix was ___ because ___."</i></p>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>missing · empty · NaN</dt><dd>a cell with no value</dd>
+    <dt>drop · fill</dt><dd>remove the rows · put a value in the empty cells</dd>
+    <dt>duplicate</dt><dd>a row that appears more than once</dd>
+    <dt>clean</dt><dd>fix the problems in data</dd>
+    <dt>type · convert</dt><dd>text or number · change from one type to another</dd>
+    <dt>replace · strip</dt><dd>swap some text for other text · remove spaces at the ends</dd>
+    <dt>title case</dt><dd>First Letter Of Each Word Capital</dd>
+    <dt>mistake</dt><dd>a value that can't be true</dd>
+    <dt>log</dt><dd>a written list of what you changed and why</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> "I dropped / filled ___ because…" · "Before: ___ · After: ___."</p>
+</section>
+
+<section>
+  <h2>Next — Which chart answers my question?</h2>
+  <p>The same 30 days of weather as a table, a line and a bar chart: which one shows <i>the hottest week</i> in one second? Next time your clean data becomes pictures.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 7</footer>
+</body>
+</html>

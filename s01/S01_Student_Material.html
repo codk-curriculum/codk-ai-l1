@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 1 · What is data? · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 1</div>
+  <h1>What is data, and how does a question become an answer?</h1>
+  <p>Your notes from today, and your homework.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>The Data Cycle</h2>
+  <p>Every session in this level follows the same four steps. Today you did all four with a small table.</p>
+  <div class="cycle">
+    <div>Ask a question<small>What do I want to know?</small></div>
+    <div>Find the data<small>Which table can answer it?</small></div>
+    <div>Analyse<small>Sort, filter, count…</small></div>
+    <div>Answer in words<small>One clear sentence</small></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">2</span>The parts of a table</h2>
+  <div class="anat">
+    <table class="data" aria-label="Phones table with its parts marked">
+      <tr><th>brand</th><th>model</th><th>price_usd</th><th>battery_mah</th><th>camera_mp</th><th>year</th></tr>
+      <tr><td>Apple</td><td class="id">iPhone 15</td><td class="colhl">799</td><td>3349</td><td>48</td><td>2023</td></tr>
+      <tr class="hl"><td>Samsung</td><td class="id">Galaxy A15 5G</td><td class="colhl">200</td><td>5000</td><td>50</td><td>2023</td></tr>
+      <tr><td>Samsung</td><td class="id">Galaxy S24</td><td class="colhl">800</td><td>4000</td><td>50</td><td>2024</td></tr>
+      <tr><td>Google</td><td class="id">Pixel 8a</td><td class="colhl">499</td><td>4492</td><td>64</td><td>2024</td></tr>
+    </table>
+    <div class="labels">
+      <div><span class="sw" style="background:#1B4577"></span><b>Header row</b> — the names of the columns.</div>
+      <div><span class="sw" style="background:#E6F7FB;border:1px solid #9BD"></span><b>Row</b> — one thing (here: one phone).</div>
+      <div><span class="sw" style="background:#FFF3CC;border:1px solid #DB6"></span><b>Column</b> — one fact about every thing (here: the price).</div>
+      <div><b>Identifier column</b> — names each row (<code>model</code>).</div>
+      <div><b>Cell</b> — one value: one row meets one column.</div>
+    </div>
+  </div>
+  <p class="muted">Real data: US launch prices and specs of phones from 2023–2024.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Two kinds of columns</h2>
+  <div class="two">
+    <div class="card"><h3>Categorical — “what kind?”</h3>
+      <p>brand, genre, city, club</p>
+      <p class="muted">You can count them or group them, but never add them or take their average.</p></div>
+    <div class="card"><h3>Quantitative — “how much?”</h3>
+      <p>price, goals, temperature, minutes</p>
+      <p class="muted">You can add them, compare them and take their average.</p></div>
+  </div>
+  <p><b>Tricky one:</b> <code>year</code> is a number, but often we use it to ask “which year?”. Test: <i>would it make sense to take the average?</i></p>
+  <div class="rule">Rule: <span>one column = one type of value.</span></div>
+  <table class="data" aria-label="A wrong-type cell">
+    <tr><th>model</th><th>price_usd</th></tr>
+    <tr><td class="id">iPhone 15</td><td>799</td></tr>
+    <tr><td class="id">iPhone 15 Pro Max</td><td class="bad">$1,199</td></tr>
+  </table>
+  <p><code>$1,199</code> is <b>text</b>, not a number. A computer cannot compare it with 799. People type things like <code>"12k"</code>, <code>"N/A"</code> or <code>"21 years"</code> all the time — a data person spots them and fixes them.</p>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Sort and filter</h2>
+  <p>A question has three parts: <b>which column?</b> · <b>which direction?</b> · <b>which rows?</b></p>
+  <div class="two">
+    <div class="card"><h3>Sort — put rows in order</h3>
+      <ol class="steps">
+        <li>Select the <b>whole</b> table.</li>
+        <li><b>Data → Sort range</b> (tick “data has header row”).</li>
+        <li>Choose the column. <b>A→Z</b> = smallest first (ascending). <b>Z→A</b> = biggest first (descending).</li>
+        <li>Read the top row.</li>
+      </ol></div>
+    <div class="card"><h3>Filter — show only some rows</h3>
+      <ol class="steps">
+        <li>Click inside the table.</li>
+        <li><b>Data → Create a filter</b>.</li>
+        <li>Click the filter icon on a column and choose what to keep.</li>
+        <li>Count the rows that are left.</li>
+      </ol></div>
+  </div>
+  <div class="rule">Sorting moves <span>whole rows</span>. If you sort one column alone, the prices end up next to the wrong phones.</div>
+  <p>Values in a column are different from row to row (<b>variability</b>). That is why we look at the data instead of guessing.</p>
+</section>
+
+<section class="q3">
+  <h2><span class="num">5</span>Turning curiosity into a data question</h2>
+  <div class="two">
+    <div class="card"><h3>Opinion</h3><p>“Is Samsung better?” — better at what? No column measures “better”.</p></div>
+    <div class="card"><h3>Lookup</h3><p>“What is the price of the Pixel 8a?” — one cell answers it.</p></div>
+    <div class="card"><h3>Data question</h3><p>“Which phone has the longest battery?” — looks across many rows; names the column (<code>battery_mah</code>) and what “best” means.</p></div>
+    <div class="card"><h3>Missing data</h3><p>“Which phone sells the most?” — a good question, but this table has no sales column. We would need more data.</p></div>
+  </div>
+  <p><b>Rewrite:</b> “Is Samsung better?” → “Which brand in this table has the phone with the longest battery?”</p>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Check yourself</h2>
+  <p class="muted">Answer in your head (or out loud) first, then open the answer.</p>
+  <details><summary>In a table of films, what does one row stand for? And one column?</summary>
+    <p class="ans">One row = one film. One column = one fact about every film (for example its genre or its running time).</p></details>
+  <details><summary>Why can’t you take the average of <code>club</code>?</summary>
+    <p class="ans"><code>club</code> is categorical (“what kind?”). There is no “middle club”. You can only count clubs or group by them.</p></details>
+  <details><summary>You want the <i>shortest</i> film. Which direction do you sort?</summary>
+    <p class="ans">Smallest first: A→Z (ascending), on the minutes column. The shortest film is in the top row.</p></details>
+  <details><summary>Explain to a friend why sorting only one column breaks a table.</summary>
+    <p class="ans">A row belongs together. If only the price column moves, each price ends up next to a different phone, so every row tells a false story.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">7</span>Homework <span class="pill">about 15 min</span><span class="pill">do it 2–4 days after the session</span></h2>
+  <p>Open <b>your</b> homework sheet (the one for the domain you chose), then <b>File → Make a copy</b>:</p>
+  <p class="links">
+    <a href="{{HW_SHEET_SPORTS}}">Sports</a>
+    <a href="{{HW_SHEET_FILMS}}">Films</a>
+    <a href="{{HW_SHEET_APPS}}">Apps</a>
+    <a href="{{HW_SHEET_WEATHER}}">Weather</a>
+  </p>
+
+  <h3>Part 1 — Memory Check (from memory first, then check this page)</h3>
+  <ol>
+    <li>In a table, what does one row stand for? What does one column stand for?</li>
+    <li>Is <code>city</code> categorical or quantitative? And <code>temperature</code>? How do you know?</li>
+    <li>To find the <i>smallest</i> value, which direction do you sort?</li>
+  </ol>
+  <p class="muted">Write your answers in the <b>Homework</b> tab of your sheet. No scrolling up until you have tried!</p>
+
+  <h3>Part 2 — Transfer Task (about 10 min)</h3>
+  <p>The table in your homework sheet is <b>new</b>. Answer questions A and B in the Homework tab with sort or filter (select the whole table first). Then write <b>one data question of your own</b> and the columns it needs (C).</p>
+
+  <h3>Part 3 — Say it in words</h3>
+  <p>One sentence for A and one for B:</p>
+  <div class="write">“The answer is ___ because ___.”</div>
+  <p class="muted">Your instructor will look at it with you at the start of Session 2.</p>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>data</dt><dd>facts we can collect, count or measure</dd>
+    <dt>table</dt><dd>data arranged in rows and columns</dd>
+    <dt>row</dt><dd>one thing (one phone, one player, one film)</dd>
+    <dt>column</dt><dd>one fact about every thing</dd>
+    <dt>header</dt><dd>the first row: the names of the columns</dd>
+    <dt>identifier</dt><dd>the column that names each row</dd>
+    <dt>value / cell</dt><dd>one piece of data, where a row meets a column</dd>
+    <dt>categorical</dt><dd>answers “what kind?” (brand, city, genre)</dd>
+    <dt>quantitative</dt><dd>answers “how much?” (price, goals, temperature)</dd>
+    <dt>sort</dt><dd>put the rows in order by one column</dd>
+    <dt>filter</dt><dd>show only the rows that match a rule</dd>
+    <dt>ascending</dt><dd>A→Z, smallest → biggest</dd>
+    <dt>descending</dt><dd>Z→A, biggest → smallest</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> “One row is…” · “The answer is … because…” · “I need the … column.”</p>
+</section>
+
+<section>
+  <h2>Next session</h2>
+  <p>You sorted and filtered a small table by hand. Next time the computer does it for you — in <b>Google Colab</b> with Python — and it won’t care if the table has 10 rows or 10,000.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 1</footer>
+</body>
+</html>

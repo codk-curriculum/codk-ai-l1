@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 4 · Which rows answer my question? · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 4 · Module 2: Ask the Data</div>
+  <h1>Which rows answer my question?</h1>
+  <p>Your notes from today, and your homework.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>A filter asks every row a yes/no question</h2>
+  <p>It's like an <code>if</code> from Python 1 — but for <b>all rows at once</b>. Two steps:</p>
+  <div class="two">
+    <div class="card"><h3>Step 1 — the question</h3>
+<pre class="code">big = players["goals"] > 10</pre>
+      <table class="data" aria-label="True/False column">
+        <tr><th>name</th><th>goals</th><th>goals &gt; 10</th></tr>
+        <tr><td>Mohamed Salah</td><td>18</td><td><b class="ans">True</b></td></tr>
+        <tr><td>Martin Ødegaard</td><td>8</td><td>False</td></tr>
+        <tr><td>Erling Haaland</td><td>27</td><td><b class="ans">True</b></td></tr>
+        <tr><td>Virgil van Dijk</td><td>2</td><td>False</td></tr>
+      </table></div>
+    <div class="card"><h3>Step 2 — keep the True rows</h3>
+<pre class="code">players[big]</pre>
+      <table class="data" aria-label="Filtered rows">
+        <tr><th>name</th><th>goals</th></tr>
+        <tr><td>Mohamed Salah</td><td>18</td></tr>
+        <tr><td>Erling Haaland</td><td>27</td></tr>
+      </table></div>
+  </div>
+  <p>The same two steps in one line — the question goes <b>inside</b> the brackets:</p>
+<pre class="code">players[players["goals"] > 10]</pre>
+  <div class="rule">Text uses <span>==</span> and quotes: <span>players[players["position"] == "Forward"]</span>. One <code>=</code> puts a value in; <code>==</code> asks a question.</div>
+  <p class="muted">Other questions: <code>&lt;</code> less than · <code>&gt;=</code> at least · <code>&lt;=</code> at most · <code>!=</code> not equal.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Two conditions</h2>
+  <div class="two">
+    <div class="card"><h3><code>&amp;</code> — both must be true</h3><p>Fewer rows: a row has to pass both questions.</p></div>
+    <div class="card"><h3><code>|</code> — at least one is true</h3><p>More rows: a row passes if it passes either question.</p></div>
+  </div>
+<pre class="code">players[(players["goals"] > 10) &amp; (players["age"] &lt; 23)]</pre>
+  <p>Each question sits in its <b>own round brackets</b>. And it's <code>&amp;</code>, not the word <code>and</code> — Python's <code>and</code> works on one True/False; pandas has a whole column of them.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Sort, top n — and did the table change?</h2>
+<pre class="code">top = players.sort_values(by="goals", ascending=False).head(3)</pre>
+  <div class="labels row3">
+    <div><code>by="goals"</code> — sort <b>by</b> this column</div>
+    <div><code>ascending=False</code> — biggest first</div>
+    <div><code>.head(3)</code> — keep the top 3</div>
+  </div>
+  <p><code>by=</code> and <code>ascending=</code> are <b>named settings</b> (keyword arguments): you say what each value means.</p>
+  <div class="rule">A method gives you a <span>new</span> table. The old one stays the same unless you save the result: <span>top = …</span></div>
+  <p><b>Filter first, then sort</b> to answer “the top 3 <i>among</i> these rows”. Saving each step in a variable makes it easy to check:</p>
+<pre class="code">step1 = players[players["goals"] &gt; 10]                      <span class="c"># which rows?</span>
+step2 = step1.sort_values(by="goals", ascending=False)     <span class="c"># in what order?</span>
+answer = step2.head(3)                                     <span class="c"># how many?</span></pre>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Fewer rows, weaker evidence</h2>
+  <p>After a filter, always look at <b>how many rows</b> are left. If only 4 players are left, you can't tell a client “forwards always score the most”. A conclusion from a few rows is a weak conclusion — say how many rows it is based on.</p>
+</section>
+
+<section>
+  <h2><span class="num">5</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common errors">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td><code>SyntaxError</code> inside the brackets</td><td><code>=</code> instead of <code>==</code></td><td><code>==</code> asks the question</td></tr>
+    <tr><td>0 rows for <code>"al ahly"</code>, or <code>NameError</code></td><td>Text must match exactly and needs quotes</td><td>Copy a value from <code>head()</code></td></tr>
+    <tr><td><code>ValueError: The truth value of a Series is ambiguous</code></td><td><code>and</code> / <code>or</code> on whole columns</td><td>Use <code>&amp;</code> / <code>|</code></td></tr>
+    <tr><td><code>TypeError</code> or a strange result with <code>&amp;</code></td><td>Missing round brackets</td><td>Each condition in its own <code>( )</code></td></tr>
+    <tr><td>The table isn't sorted</td><td>The result wasn't saved</td><td><code>top = df.sort_values(…)</code></td></tr>
+    <tr><td>The smallest values are on top</td><td><code>ascending=True</code> (the default)</td><td><code>ascending=False</code> for “top”</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Check yourself</h2>
+  <details><summary>What does <code>films["minutes"] &gt; 120</code> give you on its own?</summary>
+    <p class="ans">A column of True/False — one answer for every film. Put it inside <code>films[ ]</code> to keep the True rows.</p></details>
+  <details><summary>Will <code>&amp;</code> usually give more rows or fewer rows than one condition alone?</summary>
+    <p class="ans">Fewer (or the same) — a row must pass both questions.</p></details>
+  <details><summary>Fix it: <code>apps[apps["category"] = "Racing"]</code></summary>
+    <p class="ans"><code>apps[apps["category"] == "Racing"]</code> — a question needs <code>==</code>.</p></details>
+  <details><summary>Explain to a friend why you filter first and sort second when a client asks for “the top 3 cheapest phones with a big battery”.</summary>
+    <p class="ans">You want the top 3 <i>among</i> the phones with a big battery. If you take the top 3 cheapest first, the battery filter might remove some of them and you'd have fewer than 3 — or the wrong 3.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">7</span>Homework <span class="pill">about 15 min</span><span class="pill">do it 2–4 days after the session</span></h2>
+  <p>Open today's notebook (in your Google Drive) and scroll to <b>🏠 HOMEWORK</b>.</p>
+  <h3>Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>What does <code>players["goals"] &gt; 10</code> give <b>before</b> you put it inside <code>players[ ]</code>?</li>
+    <li>After <code>df.sort_values("price")</code>, did <code>df</code> change? How do you keep the sorted table?</li>
+    <li><i>(Session 2)</i> In a list of dictionaries, what is one dictionary?</li>
+  </ol>
+  <h3>Transfer Task <span class="pill">about 10 min</span></h3>
+  <p>The notebook loads a dataset from <b>another domain</b>. Answer its three client questions: one number filter, one text filter, and one that needs <b>two conditions and a sort</b> (top 3). <b>Write how many rows you expect before you run each one.</b></p>
+  <h3>Say it in words</h3>
+  <div class="write">“___ rows answer the question; the top one is ___.”</div>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>filter</dt><dd>keep only the rows that match a rule</dd>
+    <dt>condition</dt><dd>a yes/no question about a value</dd>
+    <dt>True / False</dt><dd>the answers to a condition</dd>
+    <dt><code>==</code> / <code>!=</code></dt><dd>equal / not equal</dd>
+    <dt><code>&gt;</code> <code>&lt;</code> <code>&gt;=</code> <code>&lt;=</code></dt><dd>greater, less, at least, at most</dd>
+    <dt><code>&amp;</code> / <code>|</code></dt><dd>and (both) / or (at least one)</dd>
+    <dt>sort</dt><dd>put rows in order by a column</dd>
+    <dt>ascending / descending</dt><dd>small → big / big → small</dd>
+    <dt>top n</dt><dd>the first n rows after sorting</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> “___ rows answer the question.” · “I filtered first because…”</p>
+</section>
+
+<section>
+  <h2>Next session</h2>
+  <p>“My 6 videos had an <b>average</b> of 50,000 views!” — but five of them had fewer than 6,000. Next time: <b>when does the average lie?</b></p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 4</footer>
+</body>
+</html>

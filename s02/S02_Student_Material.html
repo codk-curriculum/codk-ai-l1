@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 2 · How does a computer hold a table? · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 2</div>
+  <h1>How does a computer hold a table?</h1>
+  <p>Your notes from today, and your homework.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>The notebook</h2>
+  <div class="two">
+    <div class="card"><h3>Code cell</h3><p>Python. Run it with ▶ or <b>Shift + Enter</b>. The output appears under it.</p></div>
+    <div class="card"><h3>Text cell</h3><p>Words for people: your question, your notes, your answer.</p></div>
+  </div>
+  <div class="rule">The notebook remembers what you ran, <span>in the order you ran it</span> — not top to bottom.</div>
+  <div class="timeline">
+    <div><b>1.</b> Run cell A<br><code>city = "Cairo"</code></div>
+    <div><b>2.</b> Run cell B<br><code>print(city)</code> → <code>Cairo</code></div>
+    <div><b>3.</b> Change A to <code>"Riyadh"</code><br><i>but don't run it</i></div>
+    <div class="warn"><b>4.</b> Run B again<br>→ still <code>Cairo</code>!</div>
+  </div>
+  <p><b>The fix:</b> <b>Runtime → Restart session and run all</b> — start fresh and run every cell from the top. Do it before you finish, every time.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span>From a dictionary to a table</h2>
+  <p>In Python 1 you used a dictionary for a chatbot. A dictionary can also describe <b>one thing</b>:</p>
+  <pre class="code"><span class="k">{</span><span class="key">"brand"</span>: "Apple", <span class="key">"model"</span>: "iPhone 15", <span class="key">"price_usd"</span>: 799<span class="k">}</span></pre>
+  <p>Put several dictionaries in a <b>list</b>, and you have a table:</p>
+  <div>
+<pre class="code">phones = [
+  {"brand": "Apple",   "model": "iPhone 15",     "price_usd": 799},
+  {"brand": "Samsung", "model": "Galaxy A15 5G", "price_usd": 200},
+  {"brand": "Samsung", "model": "Galaxy S24",    "price_usd": 800},
+]</pre>
+    <div class="labels row3">
+      <div><b>Each dictionary</b> → one <b>row</b></div>
+      <div><b>Each key</b> → one <b>column</b> (the header)</div>
+      <div><b>Commas</b> separate the rows</div>
+    </div>
+  </div>
+<pre class="code"><span class="c"># borrow the pandas toolbox and give it a short name</span>
+import pandas as pd
+
+phones_df = pd.DataFrame(phones)   <span class="c"># list of dictionaries → table</span>
+phones_df.head(2)                  <span class="c"># show the first 2 rows</span></pre>
+  <table class="data" aria-label="The DataFrame">
+    <tr><th></th><th>brand</th><th>model</th><th>price_usd</th></tr>
+    <tr><td class="muted">0</td><td>Apple</td><td class="id">iPhone 15</td><td>799</td></tr>
+    <tr><td class="muted">1</td><td>Samsung</td><td class="id">Galaxy A15 5G</td><td>200</td></tr>
+  </table>
+  <p><b>The dot</b> in <code>phones_df.head(2)</code> means “use this thing's tool” — just like <code>name.upper()</code> in Python 1. The numbers on the left (0, 1) are pandas' row labels.</p>
+  <p class="muted">Python 2 students: <code>phones_df</code> is an <b>object</b> and <code>head()</code> is one of its <b>methods</b>.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>A bigger table from a file</h2>
+  <p>A <b>CSV</b> file is a table saved as text: one line per row, commas between values, and the first line is the header.</p>
+  <div>
+<pre class="code">brand,model,price_usd,battery_mah,ram_gb,year
+Google,Pixel 7a,394,4385,8,2023
+Samsung,Galaxy S23,706,3900,8,2023</pre>
+    <table class="data" aria-label="The same rows as a table">
+      <tr><th>brand</th><th>model</th><th>price_usd</th><th>…</th></tr>
+      <tr><td>Google</td><td class="id">Pixel 7a</td><td>394</td><td>…</td></tr>
+      <tr><td>Samsung</td><td class="id">Galaxy S23</td><td>706</td><td>…</td></tr>
+    </table>
+  </div>
+<pre class="code">phones = pd.read_csv("link to the file")   <span class="c"># the link is text, so it goes in quotes</span>
+phones.head()                               <span class="c"># first 5 rows</span>
+phones                                      <span class="c"># the whole table</span></pre>
+  <p>Under the whole table pandas writes its size, for example <b>200 rows × 6 columns</b>. That is the first thing a data person checks.</p>
+</section>
+
+<section>
+  <h2><span class="num">4</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common errors">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td><code>NameError: name 'pd' is not defined</code></td><td>The <code>import pandas as pd</code> cell hasn't run yet</td><td>Restart session and run all</td></tr>
+    <tr><td><code>AttributeError … dataframe</code></td><td>Python is case-sensitive</td><td>Write <code>pd.DataFrame</code> — capital D, capital F</td></tr>
+    <tr><td><code>SyntaxError</code> on <code>read_csv(https://…)</code></td><td>A link is text</td><td>Put it in quotes: <code>read_csv("https://…")</code></td></tr>
+    <tr><td>An extra column and <code>NaN</code> cells</td><td>A key was typed differently in one dictionary</td><td>Keys must match exactly — one column, one name</td></tr>
+    <tr><td>The table didn't change after you edited the list</td><td>You didn't run the cell again</td><td>Run order rule!</td></tr>
+  </table>
+  <p class="muted"><code>NaN</code> means an <b>empty cell</b>. You'll meet it again in Session 7.</p>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Check yourself</h2>
+  <p class="muted">Answer in your head (or out loud) first, then open the answer.</p>
+  <details><summary>You run A (<code>team = "Al Ahly"</code>), then B (<code>print(team)</code>). You change A to <code>"Zamalek"</code> but don't run it. What does B print?</summary>
+    <p class="ans"><code>Al Ahly</code> — the notebook only knows the value that was <b>run</b>. Restart session and run all to fix it.</p></details>
+  <details><summary>A list has 4 dictionaries, each with the same 5 keys. How big is the table?</summary>
+    <p class="ans">4 rows × 5 columns.</p></details>
+  <details><summary>What is the difference between <code>head()</code> and <code>head(3)</code>?</summary>
+    <p class="ans"><code>head()</code> shows the first 5 rows; <code>head(3)</code> shows the first 3.</p></details>
+  <details><summary>Explain to a friend why a list of dictionaries is “the same thing” as your Session 1 sheet.</summary>
+    <p class="ans">Each dictionary is one row (one thing) and each key is one column name, so it holds exactly the rows and columns you had in the sheet.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">6</span>Homework <span class="pill">about 15 min</span><span class="pill">do it 2–4 days after the session</span></h2>
+  <p>Open <b>the same notebook you used today</b> (it is saved in your Google Drive) and scroll to <b>🏠 HOMEWORK</b> at the end. Everything you need is already there.</p>
+
+  <h3>Part 1 — Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>You changed a cell but didn't run it. Which value does the notebook remember?</li>
+    <li>In a list of dictionaries, what is one dictionary in the table? What is one key?</li>
+    <li><i>(Session 1)</i> Is <code>price</code> categorical or quantitative?</li>
+  </ol>
+
+  <h3>Part 2 — Transfer Task (about 8 min)</h3>
+  <p><b>A.</b> Build a table of <b>5</b> things from your domain — <b>different</b> ones from today — as a list of dictionaries, and turn it into a DataFrame.</p>
+  <p><b>B.</b> Load your <b>second file</b> (the link is in the notebook) and find its size.</p>
+
+  <h3>Part 3 — Say it in words</h3>
+  <div class="write">“My second table has ___ rows; one row is ___.”</div>
+
+  <h3>Find Out <span class="pill">3–5 min</span></h3>
+  <p>Find <b>one real company or job</b> that uses Python and pandas for data, and what they use it for. Bring back the <b>link</b> and <b>one sentence in your own words</b>.</p>
+  <div class="card"><b>Search tip — the search formula:</b> tool + what you want + “example”.<br>
+    For example: <code>pandas read csv example</code> · <code>pandas used by companies example</code></div>
+  <p class="muted">Your instructor will look at it with you at the start of Session 3.</p>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>notebook</dt><dd>a page of cells you can run (Google Colab)</dd>
+    <dt>cell</dt><dd>one box in a notebook: code or text</dd>
+    <dt>run</dt><dd>tell Python to do what a code cell says</dd>
+    <dt>output</dt><dd>what appears under a cell after it runs</dd>
+    <dt>error</dt><dd>Python's message that something is wrong — read it, it helps</dd>
+    <dt>list</dt><dd>several values in order, inside <code>[ ]</code></dd>
+    <dt>dictionary</dt><dd>keys and values inside <code>{ }</code></dd>
+    <dt>key / value</dt><dd>the name / the data it holds</dd>
+    <dt>import</dt><dd>borrow a toolbox (a <b>library</b>)</dd>
+    <dt>DataFrame</dt><dd>pandas' table</dd>
+    <dt>CSV</dt><dd>a table saved as text with commas</dd>
+    <dt>NaN</dt><dd>an empty cell</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> “The notebook remembers…” · “Each dictionary is…” · “My table has … rows.”</p>
+</section>
+
+<section>
+  <h2>Next session</h2>
+  <p>Real data lives on real websites. Next time you'll open a dataset page like a professional, load it, look inside it in four lines of code — and write a report for a client: <b>Meet My Dataset</b>.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 2</footer>
+</body>
+</html>

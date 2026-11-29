@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 11 · My Recommender · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+  .routine{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 14px}
+  .routine .r{background:var(--light);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700;font-size:.9rem}
+  .routine .ar{color:var(--teal);font-weight:700}
+  ul.check{list-style:none;padding-left:0}ul.check li{padding:4px 0 4px 30px;position:relative}ul.check li:before{content:"☐";position:absolute;left:4px;font-size:1.1rem;color:var(--teal)}
+  p code,li code,summary code,td code{overflow-wrap:anywhere;word-break:break-word}
+  .card.ai{background:#FFF8E1;border-color:#F3D98B;margin:10px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 11 · Final project, part 1</div>
+  <h1>How can data recommend something for me?</h1>
+  <p>Final project: <b>My Recommender</b> — a working prototype for a real client, built from data you found yourself.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>How apps decide what to show you</h2>
+  <p>Streaming, shopping, music and delivery apps all recommend things. Many real products started with <b>simple rules</b> like the ones you'll write today — before any machine learning.</p>
+  <div class="routine">
+    <span class="r">👤 Preferences</span><span class="ar">→</span><span class="r">🔢 Score</span><span class="ar">→</span><span class="r">🔍 Filter</span><span class="ar">→</span><span class="r">⬇️ Sort</span><span class="ar">→</span><span class="r">🏆 Top 3</span>
+  </div>
+  <table class="data" aria-label="The recommender pipeline">
+    <tr><th>Step</th><th>Question it answers</th><th>You learned it in</th></tr>
+    <tr><td>Preferences</td><td>What does <b>this</b> user want?</td><td>Python 1 (variables)</td></tr>
+    <tr><td>Score</td><td>How good is each item, for this user?</td><td>Session 5 (new columns)</td></tr>
+    <tr><td>Filter</td><td>Which items fit at all? (budget, genre, month…)</td><td>Session 4</td></tr>
+    <tr><td>Sort + top 3</td><td>Which fit items are best?</td><td>Session 4</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">2</span>The pipeline, step by step</h2>
+  <p>Example: a family with young kids wants an <b>animation</b> film of at most <b>100 minutes</b>.</p>
+<pre class="code"><span class="c"># 1. preferences</span>
+genre = "Animation"
+max_minutes = 100
+
+<span class="c"># 2. score — on the whole table first</span>
+films["score"] = films["rating"] * 2 + films["critics"] * 1
+
+<span class="c"># 3. filter — only what fits this user</span>
+fits = films[(films["genre"] == genre) &amp; (films["minutes"] &lt;= max_minutes)]
+
+<span class="c"># 4. sort + top 3</span>
+recommendations = fits.sort_values(by="score", ascending=False).head(3)</pre>
+  <table class="data" aria-label="Top 3 for the family">
+    <tr><th>#</th><th>title</th><th>rating</th><th>critics</th><th>score</th></tr>
+    <tr><td>1</td><td>Toy Story</td><td>8.3</td><td>9.2</td><td>8.3 × 2 + 9.2 = <b>25.8</b></td></tr>
+    <tr><td>2</td><td>Up</td><td>8.3</td><td>8.8</td><td>25.4</td></tr>
+    <tr><td>3</td><td>Finding Nemo</td><td>8.2</td><td>9.0</td><td>25.4</td></tr>
+  </table>
+  <p class="muted"><code>critics</code> is the Metascore divided by 10, so both columns go from 0 to 10. 55 of 170 films fit this family.</p>
+  <div class="rule">Make the score on the <span>whole table</span> first, then filter. Every item gets a score the same way, and pandas won't warn you about changing a filtered copy.</div>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Weights are a choice, not a fact</h2>
+  <p>The weights (<code>* 2</code>, <code>* 1</code>) say what matters more <b>for this user</b>. Same data, different weights, different winners:</p>
+  <table class="data" aria-label="Weights change the winner">
+    <tr><th>Score</th><th>Top 3</th></tr>
+    <tr><td><code>rating * 2 + critics * 1</code></td><td>Toy Story · Up · Finding Nemo</td></tr>
+    <tr><td><code>rating * 5 + critics * 1</code></td><td><b>The Lion King</b> · Toy Story · Up</td></tr>
+  </table>
+  <p>So you must be able to <b>explain your weights</b> to the client.</p>
+  <div class="two">
+    <div class="card"><h3>Lower is better? Use the filter</h3><p>Price belongs in the <b>filter</b> (the budget), not in the score — otherwise the most expensive item wins.</p></div>
+    <div class="card"><h3>Different scales? Share of the best</h3><p>Rating 0–10 and votes in thousands: votes would decide everything. Turn each column into a share of the best (0 to 1) first:</p>
+<pre class="code">films["votes_pts"] = films["votes_k"] / films["votes_k"].max()</pre></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Test with two users</h2>
+  <p>A recommender that gives everyone the same list isn't recommending. Run it for two users with different preferences:</p>
+  <ul class="steps">
+    <li>Are the two top 3s <b>different</b>?</li>
+    <li>Are they <b>sensible</b> for each user?</li>
+    <li>Is a list empty or strange? Print <code>len(fits)</code> after the filter — a filter that's too strict, or a cleaning gap?</li>
+  </ul>
+  <p>Then ask one more question: <b>which kind of user would get poor suggestions from this dataset — and why?</b> (You'll use it in Session 12.)</p>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Your dataset</h2>
+  <p>Check the dataset you found against the four requirements — <b>≥ 50 rows · ≥ 2 number columns · ≥ 1 category column · no private personal data</b>. Not suitable? Take the Codk backup — no problem.</p>
+  <table class="data" aria-label="Codk backups and tested pages">
+    <tr><th>Domain</th><th>Codk backup</th><th>Other tested sources</th></tr>
+    <tr><td>Technology</td><td>Phones 2021–2023 (price, battery, screen, memory)</td><td>Phones dataset and Google Play snapshot on GitHub</td></tr>
+    <tr><td>Sports</td><td>Fantasy Premier League 2023-24 (price, goals, assists, clean sheets)</td><td>Fantasy-Premier-League (every season) · openfootball</td></tr>
+    <tr><td>Films &amp; series</td><td>Family films (rating, critics, minutes, votes)</td><td>tidytuesday (movies, Pixar)</td></tr>
+    <tr><td>Weather &amp; cities</td><td>17 cities × 12 months (temperature, sunshine per day)</td><td>global-temp · NOAA daily station files</td></tr>
+  </table>
+  <p>Then the routine you know: <b>dataset card</b> (Session 3) → <b>clean</b> what would break the recommender (Session 7) → save.</p>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Final project checklist</h2>
+  <ul class="check">
+    <li>I found my dataset myself and I can say why I chose it.</li>
+    <li>My dataset card says what one row is, the key columns, where the data came from, and what is missing.</li>
+    <li>I cleaned the problems that would break my recommender, and I saved the clean table.</li>
+    <li>My recommender filters, makes a score from at least two columns, sorts, and shows the top 3.</li>
+    <li>It gives different answers for two different users.</li>
+    <li>I can explain why the first item came first for one user.</li>
+    <li>I can say one way my data could make the recommender unfair.</li>
+    <li>My notebook works after <i>Restart session and run all</i>.</li>
+    <li>I can present it in 2–3 minutes without reading my code.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="num">7</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common mistakes">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td>Votes (thousands) decide everything</td><td>Columns on very different scales</td><td>Share of the best</td></tr>
+    <tr><td>The most expensive item is recommended</td><td>Price in the score as "bigger is better"</td><td>Price belongs in the filter</td></tr>
+    <tr><td>An empty list</td><td>Filter too strict</td><td>Print <code>len(fits)</code> after each step</td></tr>
+    <tr><td>The same top 3 for both users</td><td>The preferences aren't used</td><td>"Where does the user's choice appear in my code?"</td></tr>
+    <tr><td><code>SettingWithCopyWarning</code></td><td>Score added after filtering</td><td>Make the score on the whole table first</td></tr>
+    <tr><td>Three names typed by hand</td><td>Hard-coded answer</td><td>"Change the budget — does my list change?"</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">8</span>Check yourself</h2>
+  <details><summary>A phone store puts <code>price_usd</code> in the score with weight 2. What goes wrong?</summary><p class="ans">The most expensive phones get the highest scores. Price is something the customer wants <i>less</i> of — put it in the filter as a budget.</p></details>
+  <details><summary>Your two users get exactly the same top 3. Name two places to look.</summary><p class="ans">The filter (does it use each user's preferences?) and the weights (did you change them for the second user?).</p></details>
+  <details><summary>Why must the score be made before the filter?</summary><p class="ans">So every item gets its score from the same table in the same way — and pandas doesn't warn about adding a column to a filtered copy.</p></details>
+  <details><summary>Explain to a friend why weights are "a choice, not a fact".</summary><p class="ans">The data gives the ratings; <i>you</i> decide how much each one counts. A different user — or a different person building it — could choose other weights and get other winners.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">9</span>Homework <span class="pill">about 15 min</span></h2>
+  <p>In your final-project notebook, at the end of <b>PART 1</b>.</p>
+  <h3>Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>What does each weight in your score mean?</li>
+    <li>Why do we create the score before filtering?</li>
+    <li><i>(Session 9)</i> What are the four verdicts of a fact-check?</li>
+  </ol>
+  <h3>Presentation order</h3>
+  <p>One line each: question → data source → how it decides (no code words) → one result → one limitation.</p>
+  <h3>🤖 AI moment — Checker (feedback, not rewriting)</h3>
+  <p>After your recommender works, ask an AI: <i>"What could be unfair or weak about a recommender that works like this?"</i> Pick <b>one</b> point and say whether you agree and why, in the AI Log. <b>Never</b> ask it to rewrite your code.</p>
+  <div class="card ai"><h3>Under 13? Use this prepared AI answer instead</h3>
+    <p><i>"A recommender like this can be unfair or weak in a few ways: (1) it only knows the items in its table, so anything missing can never be suggested; (2) if the data is old, new items are invisible; (3) the weights were chosen by one person, so users who care about other things get worse suggestions; (4) items with very few ratings can win by luck; (5) prices or measures may not match where the user lives."</i></p>
+    <p>Pick <b>one</b> point. Do you agree? Why — with an example from <b>your</b> notebook?</p>
+  </div>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>recommend · recommender</dt><dd>suggest · a program that suggests</dd>
+    <dt>user · preference</dt><dd>the person it's for · what they want</dd>
+    <dt>score · weight</dt><dd>one number from several columns · how much a column counts</dd>
+    <dt>budget</dt><dd>the most a user will pay</dd>
+    <dt>top 3 · pipeline</dt><dd>the three best · steps that run one after another</dd>
+    <dt>fair</dt><dd>gives every kind of user a good chance</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> "My recommender first…, then…, then…" · "I gave ___ the biggest weight because…"</p>
+</section>
+
+<section>
+  <h2>Next — Is my recommender good, and can I explain it?</h2>
+  <p>Finish it, catch an AI's mistake about your own project, and present it to your client. Then: your portfolio and your certificate.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 11</footer>
+</body>
+</html>

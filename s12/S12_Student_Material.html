@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 12 · Is my recommender good? · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+  .routine{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 14px}
+  .routine .r{background:var(--light);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700;font-size:.9rem}
+  .routine .ar{color:var(--teal);font-weight:700}
+  ul.check{list-style:none;padding-left:0}ul.check li{padding:4px 0 4px 30px;position:relative}ul.check li:before{content:"☐";position:absolute;left:4px;font-size:1.1rem;color:var(--teal)}
+  p code,li code,summary code,td code{overflow-wrap:anywhere;word-break:break-word}
+  .card.ai{background:#FFF8E1;border-color:#F3D98B;margin:10px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 12 · Final project, part 2 · Grand Finale</div>
+  <h1>Is my recommender good, and can I explain it?</h1>
+  <p>Finish it, check it, catch the AI, present it — and look back at everything you can do now.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>Today in your notebook</h2>
+  <p>Open your final-project notebook from Session 11 and scroll to <b>PART 2</b>.</p>
+  <div class="routine">
+    <span class="r">⚖️ Fairness</span><span class="ar">→</span><span class="r">🛠️ Finish or extend</span><span class="ar">→</span><span class="r">📊 Key chart</span><span class="ar">→</span>
+    <span class="r">🧪 Break it</span><span class="ar">→</span><span class="r">🤖 Catch the AI</span><span class="ar">→</span><span class="r">🎤 Present</span>
+  </div>
+  <p class="muted">Not finished last time? Make the simple version work first: one filter → a score from two columns with equal weights → top 3. A complete simple recommender is better than an incomplete big one.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Is it fair?</h2>
+  <p>Answer in a text cell: <b>which users would get poor suggestions from my recommender, and why? What data would make it fairer?</b></p>
+  <div class="two">
+    <div class="card"><h3>Look for…</h3><ul class="steps"><li>items or places that are <b>not in the data</b> at all</li><li>rows your <b>cleaning removed</b></li><li>things users care about that have <b>no column</b></li><li>old data, or one country only</li></ul></div>
+    <div class="card"><h3>Example (films)</h3><p>Families who want films after 2013, or not in English, get nothing — they aren't in the data. And films with no critics score were dropped, so they can never be suggested.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Extend it: a rule of your own</h2>
+  <p>Add one rule with a <b>planned</b> effect, and show the top 3 before and after.</p>
+<pre class="code">films = films[films["title"] != "Toy Story"]     <span class="c"># the family has already watched it</span></pre>
+  <p>Other ideas: a minimum number of ratings, so an item rated by three people can't win · only items from recent years · a brand or country the user doesn't want.</p>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Try to break it</h2>
+  <p>What if a user's choices match <b>nothing</b>? An empty table isn't an answer. Say it politely — with your Python 1 <code>if</code>:</p>
+<pre class="code">if len(fits) == 0:
+    print("Sorry — nothing matches these choices. Try a bigger budget or another genre.")
+else:
+    print(fits.sort_values(by="score", ascending=False).head(3))</pre>
+  <p>Then <b>Restart session and run all</b>. Everything must still work.</p>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Catch the AI</h2>
+  <p>Your instructor gives you an AI-written summary of <b>your</b> project. It sounds confident and friendly — and <b>one sentence is false</b>. Find it and correct it with evidence from your notebook.</p>
+  <ol class="steps">
+    <li>Which sentence makes a <b>"because"</b> claim? Does your notebook show a cause, or only that two things move together?</li>
+    <li>Which <b>number</b> can you check? Find the row or the line that has it.</li>
+    <li>Does it say an item is the "most" or "best" of all? Check — was it really, or did it win only inside your <b>filter</b>, with your <b>score</b>?</li>
+  </ol>
+  <div class="write">"The AI said ___. But my notebook shows ___ (line / number). The correct sentence is ___."</div>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Presenting to your client (2–3 minutes)</h2>
+  <div class="two">
+    <div class="card"><h3>Your prompt card</h3>
+      <ol><li>My client asked…</li><li>I used data from…</li><li>My recommender decides by… <i>(no code words)</i></li><li>For example, for a user who…</li><li>One limitation is…</li></ol></div>
+    <div class="card"><h3>Tips</h3>
+      <ul class="steps"><li>Tell them what it <b>does</b>, not what you <b>typed</b>.</li><li>Show <b>one</b> honest chart with a title and labels.</li><li>Have one example user ready.</li><li>Arabic is fine — keep the data words in English.</li></ul></div>
+  </div>
+  <p>Your client will ask 2–3 questions — for example <i>"Why did this one come first?"</i> or <i>"Who would get bad suggestions?"</i> — and ask you to make one small change live. That's normal: it shows you really understand your project.</p>
+</section>
+
+<section>
+  <h2><span class="num">7</span>Jobs that do what you did</h2>
+  <table class="data" aria-label="Careers">
+    <tr><th>Job</th><th>What they do that you did this level</th></tr>
+    <tr><td>Data analyst</td><td>cleans data, compares groups, answers a client's question</td></tr>
+    <tr><td>Sports analyst</td><td>compares players fairly — per match, with group sizes</td></tr>
+    <tr><td>Product analyst</td><td>decides what users of a shopping, food or streaming app see first</td></tr>
+    <tr><td>Data scientist</td><td>finds relationships and builds models that predict</td></tr>
+    <tr><td>Machine-learning engineer</td><td>builds systems that <b>learn</b> the rules from data</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">8</span>What comes next</h2>
+  <div class="rule">You chose the weights. What if the computer could <span>learn</span> the rules from data?</div>
+  <div class="two">
+    <div class="card"><h3>AI Track → ML 1</h3><p>A computer looks at lots of examples and learns what matters. But it learns only from the data it is given — so cleaning, fairness and checking still decide whether it's any good.</p></div>
+    <div class="card"><h3>Data Track → Data 2</h3><p>Statistics and storytelling: <i>how sure can I be?</i> — and how to tell a true story with data.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">9</span>Your portfolio</h2>
+  <table class="data" aria-label="Portfolio">
+    <tr><th>Project</th><th>The job</th></tr>
+    <tr><td>Meet My Dataset (S3)</td><td>a dataset audit for a team</td></tr>
+    <tr><td>The Fair Comparison (S6)</td><td>a performance analysis for a client</td></tr>
+    <tr><td>True or Fake? (S9)</td><td>a fact-check of a viral chart</td></tr>
+    <tr><td>My Recommender (S11–12)</td><td>a working recommender prototype</td></tr>
+  </table>
+  <p>Say one thing you're proud of in each. Then the level reflection in your notebook: <i>What can I do now that I couldn't in Session 1? What was hardest? What helped me most?</i></p>
+  <p class="muted">Your certificate comes with the completion report. Sharing your portfolio: under 13 with your family; 13–15 as a link with a parent's OK; 16+ in a LinkedIn post if you wish.</p>
+</section>
+
+<section class="hw">
+  <h2><span class="num">10</span>After the level <span class="pill">optional</span></h2>
+  <p>Show your portfolio to your family and explain one project in your own words. 13+: prepare a portfolio link with a parent's approval.</p>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>prototype</dt><dd>a first working version to test</dd>
+    <dt>fair · limitation</dt><dd>good for every kind of user · something it can't do well</dd>
+    <dt>rule</dt><dd>a step you add on purpose that changes the result</dd>
+    <dt>claim · evidence</dt><dd>something said to be true · the number or line that proves or breaks it</dd>
+    <dt>portfolio</dt><dd>a collection of your best work</dd>
+  </dl>
+  <p class="muted"><b>Starters:</b> "My client asked…" · "My recommender decides by…" · "For example, for a user who…" · "One limitation is…"</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 12</footer>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 5 · When does the average lie? · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+  .numline{position:relative;height:74px;margin:14px 0 6px}
+  .numline .track{position:absolute;left:0;right:0;top:22px;height:3px;background:var(--line);border-radius:2px}
+  .numline .dot{position:absolute;top:10px;transform:translateX(-50%);background:var(--navy);color:#fff;border-radius:999px;font-size:.8rem;padding:2px 8px}
+  .numline .dot.med{background:var(--green);color:var(--dark)}.numline .dot.far{background:var(--red)}
+  .numline .flag{position:absolute;top:44px;transform:translateX(-50%);font-size:.82rem;font-weight:700;white-space:nowrap}
+  .numline .flag.med{color:#0B6B47}.numline .flag.mean{color:var(--red)}
+  .card.ai{background:#FFF8E1;border-color:#F3D98B;margin:10px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 5 · Module 2: Ask the Data</div>
+  <h1>When does the average lie?</h1>
+  <p>Your notes from today, and your homework.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>Mean, median, range</h2>
+  <div class="two">
+    <div class="card"><h3>Mean — share everything equally</h3><p>Add all the values, divide by how many.<br><b>3, 4, 5, 6, 42</b> → 60 ÷ 5 = <b>12</b></p></div>
+    <div class="card"><h3>Median — the middle value</h3><p>Sort, then take the middle (with an even count: halfway between the two middle values).<br><b>3, 4, <u>5</u>, 6, 42</b> → <b>5</b></p></div>
+  </div>
+  <div class="numline" aria-label="Number line">
+    <div class="track"></div>
+    <span class="dot" style="left:2%">3</span><span class="dot" style="left:4.5%">4</span><span class="dot med" style="left:7%">5</span><span class="dot" style="left:9.5%">6</span><span class="dot far" style="left:97%">42</span>
+    <span class="flag med" style="left:7%">median 5</span><span class="flag mean" style="left:24%">mean 12</span>
+  </div>
+  <p>One big value (42) pulled the mean all the way to 12 — but the middle didn't move. <b>Range</b> = max − min = 42 − 3 = 39 (how spread out the values are).</p>
+<pre class="code">df["goals"].mean()      <span class="c"># mean</span>
+df["goals"].median()    <span class="c"># median</span>
+df["goals"].max() - df["goals"].min()   <span class="c"># range</span></pre>
+  <p class="muted">Only on quantitative columns (“how much?”). There is no mean of <code>club</code>.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Outliers: mistake or real?</h2>
+  <p>An <b>outlier</b> is a value far from the rest. It pulls the mean, but barely moves the median. Every outlier gets one question first:</p>
+  <div class="two">
+    <div class="card"><h3>Mistake</h3><p>A player aged <b>150</b>, a temperature of <b>274 °C</b>, a 5-star rating of <b>47</b>. Impossible — someone typed it wrong. We fix it or remove it (Session 7).</p></div>
+    <div class="card"><h3>Real</h3><p>Salah's <b>29 goals</b> in 2024-25, WhatsApp's 75 million ratings. Surprising, but true. Real outliers <b>stay</b> — we choose which number to report and say why.</p></div>
+  </div>
+  <div class="rule">Values similar → the mean is fine. A few extreme values → <span>the median is fairer</span> for “typical”.</div>
+  <p><b>Data in the Wild:</b> official statistics usually report the <b>median</b> income, because a few very rich people would pull the mean far above what most families earn.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>New columns and <code>describe()</code></h2>
+<pre class="code">players["goals_per_match"] = players["goals"] / players["matches"]</pre>
+  <p>pandas does the division for <b>every row</b> at once — no loop. <b>Per match</b> is fairer than <b>total</b> when people played different numbers of matches: 9 goals in 10 matches beats 20 goals in 38.</p>
+<pre class="code">players["goals_per_match"].describe()</pre>
+  <table class="data" aria-label="describe rows">
+    <tr><th>Row</th><th>Means</th><th>Today?</th></tr>
+    <tr><td><code>count</code></td><td>how many values</td><td>✓</td></tr>
+    <tr><td><code>mean</code></td><td>the mean</td><td>✓</td></tr>
+    <tr><td><code>min</code> / <code>max</code></td><td>smallest / biggest</td><td>✓</td></tr>
+    <tr><td><code>50%</code></td><td>the <b>median</b></td><td>✓</td></tr>
+    <tr><td><code>std</code>, <code>25%</code>, <code>75%</code></td><td>for later</td><td>—</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">4</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common errors">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td><code>TypeError</code> on <code>df["club"].mean()</code></td><td>A text column has no mean</td><td>Only “how much?” columns</td></tr>
+    <tr><td><code>inf</code> in a new column</td><td>Dividing by 0 (a player with 0 matches)</td><td>Filter <code>matches &gt; 0</code> first</td></tr>
+    <tr><td>The new column isn't in the table</td><td>The result wasn't given a column name</td><td><code>df["new_name"] = …</code></td></tr>
+    <tr><td>A strange mean</td><td>A mistake value inside</td><td>Sort to find the extremes; mistake or real?</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Check yourself</h2>
+  <details><summary>Values 1, 2, 2, 3, 2 — mean and median?</summary><p class="ans">Mean = 10 ÷ 5 = 2; median = 2. Values are similar, so they agree.</p></details>
+  <details><summary>Four values: 4, 6, 8, 100. What is the median?</summary><p class="ans">Halfway between 6 and 8 = <b>7</b>. (The mean is 29.5 — pulled by 100.)</p></details>
+  <details><summary>A weather table shows 274 °C. Mistake or real?</summary><p class="ans">Mistake — a decimal point went missing (27.4 °C). Nowhere on Earth reaches 274 °C.</p></details>
+  <details><summary>Explain to a friend why “goals per match” can be fairer than “total goals”.</summary><p class="ans">Players play different numbers of matches. A player who scored a lot in a few matches might be better than one who scored a bit more in many more matches.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">6</span>Homework <span class="pill">about 15 min</span><span class="pill">do it 2–4 days after the session</span></h2>
+  <p>Open today's notebook (in your Google Drive) and scroll to <b>🏠 HOMEWORK</b>.</p>
+  <h3>Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>Values 2, 3, 3, 4, 40 — mean or median for “typical”? Why?</li>
+    <li>What does the <code>50%</code> row in <code>describe()</code> show?</li>
+    <li><i>(Session 3)</i> What does <code>df.shape</code> tell you?</li>
+  </ol>
+  <h3>Transfer Task <span class="pill">about 8 min</span></h3>
+  <p>The notebook loads data from another domain. Add the fair per-unit column, then find the mean and median of one column. Which describes the typical value, and why?</p>
+  <h3>Say it in words</h3>
+  <div class="write">“The typical ___ is about ___, so I'd report the ___ because ___.”</div>
+
+  <h3>Find Out <span class="pill">3–5 min</span></h3>
+  <p>Find a news headline or post that uses the word <b>“average”</b>. Would the median tell a fairer story? Bring the <b>link</b> and <b>one sentence</b>.</p>
+  <div class="card"><b>Search tip — reading the docs:</b> search <code>pandas median</code>, open the official pandas page, and jump straight to <b>Examples</b>. It's fine not to understand every word.</div>
+
+  <h3>🤖 AI moment — second teacher + checker <span class="pill">after you finish the task</span></h3>
+  <ol class="steps">
+    <li><b>First</b> choose mean or median yourself (Transfer Task).</li>
+    <li>Then ask an AI: <i>“Explain to a 12-year-old when the median is better than the mean.”</i></li>
+    <li><b>Test its rule on your own column.</b> Did it hold for your data?</li>
+    <li>Close the AI and write the idea <b>in your own words</b>.</li>
+    <li>Fill the <b>AI Log</b> in your notebook.</li>
+  </ol>
+  <div class="card ai">
+    <b>Under 13? Use this prepared AI answer instead of an AI tool.</b>
+    <p><i>“Great question! The mean is when you add up all the numbers and divide by how many there are. The median is the middle number when you put them in order. <b>You should always use the median, because the mean can be tricked by very big or very small numbers.</b> For example, if four friends have 10 sweets and one friend has 100, the mean is 28, but the median is 10, which is fairer.”</i></p>
+    <p>Check its rule on your own column: is “<b>always</b> use the median” right?</p>
+  </div>
+  <table class="data" aria-label="AI Log">
+    <tr><th>My question to the AI</th><th>What it said (short)</th><th>What I checked</th><th>Was it right? What did I keep or change?</th></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td></tr>
+  </table>
+  <p class="muted">Your instructor will ask you to explain one thing from your AI Log — without looking.</p>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>average / mean</dt><dd>add all, divide by how many</dd>
+    <dt>median</dt><dd>the middle value after sorting</dd>
+    <dt>range</dt><dd>max − min</dd>
+    <dt>minimum / maximum</dt><dd>smallest / biggest value</dd>
+    <dt>outlier</dt><dd>a value far from the rest</dd>
+    <dt>typical</dt><dd>what most values are like</dd>
+    <dt>per</dt><dd>for each one (per match, per hour)</dd>
+    <dt>summary</dt><dd><code>describe()</code>: count, mean, min, max, 50%</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> “The typical ___ is…” · “I'd report the median because…” · “This value is a mistake / real because…”</p>
+</section>
+
+<section>
+  <h2>Next session — Project: The Fair Comparison</h2>
+  <p>“Brand A has the best battery!” — “No, Brand B wins on average!” Who is right? It depends on how you compare. Next time you'll compare whole <b>groups</b> — fairly — for a real client.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 5</footer>
+</body>
+</html>

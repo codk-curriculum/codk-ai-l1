@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 3 · Meet My Dataset · Codk AI Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1B4577;--dark:#0F2A47;--green:#34D689;--teal:#03A1BC;--yellow:#F9D77E;--red:#E5485F;--light:#F5F8FB;--text:#14263F;--muted:#5B6B80;--line:#D8E1EC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.25;color:var(--dark)}
+  code,.mono{font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.92em}
+  header{background:var(--navy);color:#fff;padding:28px 20px 34px}
+  header .wrap{max-width:860px;margin:0 auto}
+  header .tag{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  header h1{color:#fff;font-size:2rem;margin:.3em 0 .2em}
+  header p{margin:0;opacity:.9}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+  section h2{margin-top:0;font-size:1.45rem}
+  .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Fredoka;font-size:1rem;margin-right:8px;vertical-align:2px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px;counter-reset:s}
+  .cycle div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;position:relative}
+  .cycle div small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .cycle div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+  table.data{border-collapse:collapse;margin:8px 0;font-size:.95rem;width:100%}
+  table.data th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-weight:700}
+  table.data td{border-bottom:1px solid var(--line);padding:6px 10px}
+  table.data td.id{font-weight:700;white-space:nowrap}
+  table.data tr.hl td{background:#E6F7FB}
+  table.data td.colhl{background:#FFF3CC}
+  table.data td.bad{background:#FDE3E7;color:var(--red);font-weight:700}
+  .anat{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .labels div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem;background:#fff}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card h3{margin:.1em 0 .4em;font-size:1.1rem}
+  .rule{background:var(--dark);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;margin:14px 0}
+  .rule span{color:var(--yellow)}
+  .steps{padding-left:1.2em}.steps li{margin:.25em 0}
+  .q3 .card h3::before{margin-right:6px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+  details summary{cursor:pointer;font-weight:700}
+  details[open] summary{margin-bottom:6px}
+  .ans{color:#0B6B47}
+  .hw{border:2px solid var(--teal)}
+  .pill{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-right:6px}
+  .links a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+  .write{border:1px dashed #B9C6D6;border-radius:10px;padding:10px 12px;color:var(--muted);margin:6px 0 12px;background:#FCFDFE}
+  dl.gloss{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0}
+  dl.gloss dt{font-weight:700}dl.gloss dd{margin:0}
+  .muted{color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}.cycle div::after{display:none}.anat,.two{grid-template-columns:1fr}dl.gloss{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section{break-inside:avoid}details{display:block}details>*{display:block}}
+
+  pre.code{background:#0F2A47;color:#E8F0FA;border-radius:12px;padding:12px 14px;overflow-x:auto;font-family:"Roboto Mono",ui-monospace,monospace;font-variant-ligatures:none;font-size:.88rem;line-height:1.5;margin:10px 0}
+  pre.code .c{color:#8FB3D9}pre.code .key{color:#F9D77E}pre.code .k{color:#34D689}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .timeline div{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.92rem}
+  .timeline div.warn{background:#FDE3E7;border-color:#F3B3BE}
+  .two>*,.anat>*{min-width:0}
+  .labels.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:700px){.labels.row3{grid-template-columns:1fr}}
+  @media(max-width:700px){table.data{display:block;overflow-x:auto}.timeline{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Codk · AI Track · Level 1 · Session 3 · Project</div>
+  <h1>What is inside this dataset?</h1>
+  <p>Project: <b>Meet My Dataset</b> — a dataset audit, the way data teams do it.</p>
+</div></header>
+<main>
+
+<section>
+  <h2><span class="num">1</span>Four questions for any new table</h2>
+  <table class="data" aria-label="Four questions and four lines">
+    <tr><th>Question</th><th>Line</th><th>What you get</th></tr>
+    <tr><td>How big is it?</td><td><code>df.shape</code></td><td><code>(200, 6)</code> = 200 rows, 6 columns</td></tr>
+    <tr><td>What are the columns called?</td><td><code>df.columns</code></td><td>the list of column names</td></tr>
+    <tr><td>What does it look like?</td><td><code>df.head()</code></td><td>the first 5 rows</td></tr>
+    <tr><td>What type is each column?</td><td><code>df.dtypes</code></td><td><code>int64</code> / <code>float64</code> = numbers · <code>object</code> = text</td></tr>
+  </table>
+  <div class="rule"><code>shape</code>, <code>columns</code> and <code>dtypes</code> have <span>no brackets</span>: they are facts about the table, not actions.</div>
+  <p><b>Watch out:</b> a column of prices that shows <code>object</code> means at least one price was typed as text (like <code>$706</code> or <code>12k</code>). You can't compare or average it until it's fixed — we'll learn how in Session 7.</p>
+  <p class="muted">Newer versions of pandas may print <code>str</code> instead of <code>object</code>. Same meaning: text.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Choosing columns</h2>
+<pre class="code">phones["model"]                     <span class="c"># ONE column  → one pair of brackets</span>
+phones[["model", "battery_mah"]]    <span class="c"># SEVERAL columns → a LIST of names inside</span></pre>
+  <p>Two columns need two names, and several names make a <b>list</b> — and a list needs its own <code>[ ]</code>. That's why there are double brackets.</p>
+  <p>Column names must match <b>exactly</b>: <code>phones["Model"]</code> gives a <code>KeyError</code>. Copy the name from <code>df.columns</code>.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Where real data lives</h2>
+  <div class="two">
+    <div class="card"><h3>Kaggle</h3><p>Thousands of datasets shared by people and companies, with a page for each one.</p></div>
+    <div class="card"><h3>GitHub</h3><p>Where programmers keep code — and data. Many projects share CSV files you can load by link.</p></div>
+    <div class="card"><h3>Our World in Data</h3><p>Charts and data about the world: health, climate, energy, population.</p></div>
+    <div class="card"><h3>Google Dataset Search</h3><p>A search engine for datasets from all over the web.</p></div>
+  </div>
+  <h3>Read the page before you download</h3>
+  <ol class="steps">
+    <li><b>Who</b> made it, and why?</li>
+    <li><b>When</b> was it last updated?</li>
+    <li>How many <b>rows</b>? What do the <b>columns</b> mean?</li>
+    <li>Is there a <b>licence</b> — may we use it?</li>
+    <li>Does it contain <b>private people's details</b>? (Public stats of famous players are fine; private people's details are not.)</li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Two ways to load a dataset</h2>
+  <div class="two">
+    <div class="card"><h3>Route A — by link</h3>
+      <p>Use the file's direct link (on GitHub: the <b>Raw</b> button):</p>
+      <pre class="code">data = pd.read_csv("raw link")</pre></div>
+    <div class="card"><h3>Route B — upload</h3>
+      <ol class="steps"><li>Save the file to your computer.</li><li>In Colab click 📁 <b>Files</b> → <b>Upload</b>.</li>
+        <li><code>pd.read_csv("file.csv")</code></li></ol>
+      <p class="muted">Uploaded files disappear when the session restarts.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">5</span>The Dataset Card</h2>
+  <p>Data professionals write a short card for every dataset they use — Kaggle and Hugging Face show one on every dataset page. Yours has these fields (⭐ = always):</p>
+  <table class="data" aria-label="Dataset card fields">
+    <tr><th>Field</th><th>Example (phones)</th></tr>
+    <tr><td>⭐ Name and link</td><td>Codk phones file</td></tr>
+    <tr><td>Who made it, and why?</td><td>The repository doesn't say who collected it — note that!</td></tr>
+    <tr><td>When was it updated?</td><td>Phones up to 2023</td></tr>
+    <tr><td>⭐ One row is…</td><td>one phone model</td></tr>
+    <tr><td>⭐ Size</td><td>200 rows × 6 columns</td></tr>
+    <tr><td>⭐ Key columns</td><td><code>brand</code> — categorical, text · <code>price_usd</code> — quantitative, but stored as text!</td></tr>
+    <tr><td>⭐ Missing or unfair?</td><td>Only 10 brands; market prices, not launch prices; one price typed as text</td></tr>
+    <tr><td>Personal data?</td><td>None — phones only</td></tr>
+    <tr><td>May we use it?</td><td>Check the licence on the page</td></tr>
+  </table>
+  <p>Then a <b>verdict for the client</b> (fit to use? what to watch out for?) and <b>one question</b> the data can answer, with the columns it needs.</p>
+</section>
+
+<section>
+  <h2><span class="num">6</span>When something goes wrong</h2>
+  <table class="data" aria-label="Common errors">
+    <tr><th>You see</th><th>Why</th><th>Fix</th></tr>
+    <tr><td><code>TypeError: 'tuple' object is not callable</code></td><td>You wrote <code>df.shape()</code></td><td>No brackets: <code>df.shape</code></td></tr>
+    <tr><td><code>KeyError</code></td><td>Column name typed differently (capital letter, space)</td><td>Copy it from <code>df.columns</code></td></tr>
+    <tr><td><code>KeyError</code> with two names</td><td><code>df["a", "b"]</code> — single brackets</td><td><code>df[["a", "b"]]</code></td></tr>
+    <tr><td><code>FileNotFoundError</code> after a restart</td><td>Uploaded files are gone</td><td>Upload again, or use the link route</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">7</span>Check yourself</h2>
+  <details><summary><code>df.shape</code> shows <code>(38, 4)</code> for a table of matches in one season. What do the numbers mean, and what is one row?</summary>
+    <p class="ans">38 rows and 4 columns; one row is one match.</p></details>
+  <details><summary><code>dtypes</code> shows <code>minutes</code> as <code>object</code> in a films table. What is the problem?</summary>
+    <p class="ans">The running times are stored as text (for example someone typed <code>1h 40m</code>), so you can't compare or average them yet.</p></details>
+  <details><summary>Fix this line: <code>df["title", "year"]</code></summary>
+    <p class="ans"><code>df[["title", "year"]]</code> — several names make a list, and the list needs its own brackets.</p></details>
+  <details><summary>Explain to a friend why you read the dataset page before you download.</summary>
+    <p class="ans">The page tells you who made the data, how old it is, what each column means, whether you may use it and whether it has private details — things the numbers alone can't tell you.</p></details>
+</section>
+
+<section class="hw">
+  <h2><span class="num">8</span>Homework <span class="pill">about 15 min</span><span class="pill">do it 2–4 days after the session</span></h2>
+  <p>Open today's notebook (it's in your Google Drive) and scroll to <b>🏠 HOMEWORK</b>.</p>
+  <h3>Memory Check (from memory first, then check)</h3>
+  <ol>
+    <li>What does <code>df.shape</code> tell you, and why no brackets?</li>
+    <li>What does <code>object</code> mean in <code>dtypes</code>, and why is it a problem for a price column?</li>
+    <li><i>(Session 1)</i> What does one row in a table stand for?</li>
+  </ol>
+  <h3>Polish <span class="pill">5–10 min</span></h3>
+  <p>Finish your Dataset Card and the verdict for the client. Then <b>Restart session and run all</b> — your notebook is a portfolio piece.</p>
+  <h3>Find Out <span class="pill">3–5 min</span></h3>
+  <p>Find a <b>second dataset</b> in your domain and compare it with today's: rows, columns, source, date. Which would you choose for the client, and why? Bring the <b>link</b> and <b>one sentence</b>.</p>
+  <div class="card"><b>Search tip — keywords + filters:</b> on Kaggle or Google Dataset Search, type 2–3 keywords (<code>premier league players</code>), then use the filters: file type <b>CSV</b>, a <b>small</b> size, and <b>recently updated</b>.</div>
+</section>
+
+<section>
+  <h2>Words to know</h2>
+  <dl class="gloss">
+    <dt>dataset</dt><dd>a collection of data, usually one or more tables</dd>
+    <dt>source</dt><dd>who made or collected the data</dd>
+    <dt>licence</dt><dd>the rules for using the data</dd>
+    <dt>shape</dt><dd>(rows, columns)</dd>
+    <dt>type</dt><dd>what kind of values a column holds</dd>
+    <dt>integer / decimal</dt><dd><code>int64</code> / <code>float64</code></dd>
+    <dt>text</dt><dd><code>object</code> (or <code>str</code>)</dd>
+    <dt>missing</dt><dd>an empty cell (<code>NaN</code>)</dd>
+    <dt>personal data</dt><dd>details about a real, private person</dd>
+    <dt>verdict</dt><dd>your judgement for the client</dd>
+  </dl>
+  <p class="muted"><b>Sentence starters:</b> “This dataset is about…” · “One row is…” · “It is fit to use because… but watch out for…”</p>
+</section>
+
+<section>
+  <h2>Next session — Module 2: Ask the Data</h2>
+  <p>A sports editor asks: <i>“Which players scored more than 10 goals — and who are the top 3?”</i> With 200 rows, you can't check by eye. Next time you'll ask the table a question and it will hand you only the rows that answer it.</p>
+</section>
+
+</main>
+<footer>Codk · AI Track · Level 1 · Session 3</footer>
+</body>
+</html>
